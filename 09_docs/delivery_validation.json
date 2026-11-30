@@ -146,9 +146,9 @@
   "failures": [],
   "non_ascii_paths": [],
   "share": {
-    "file": "12_share/research_figure_studio_summary.html",
-    "bytes": 634330,
-    "sha256": "23dfb9d4d27e0d5bbb0b006d8a61f5b6b8754397dd86347cf0e003c3e704995d",
+    "file": "12_share/figstudio_summary.html",
+    "bytes": 634272,
+    "sha256": "af9d8c0a22598e3f1255ea95d8740f691055f6e1b5442aa49d775ca101ad9808",
     "embedded_images": 2,
     "complete_tables_embedded": false,
     "copied_to_empty_directory": "11_temp/share_offline_check",

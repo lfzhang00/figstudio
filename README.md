@@ -1,4 +1,4 @@
-# Research Figure Studio
+# figstudio
 
 R 为主、Python 补充的科研绘图工程。正文 `main` 与补充 `supplementary` 分别配置，导出 PDF、可编辑 SVG、PNG、数据副本、参数及 QA 记录。
 
@@ -30,9 +30,9 @@ Python：给定节点坐标的网络图、原始显示图像面板。同一张�
 
 ## 未来通过 Codex 调用
 
-通过 `$figure-studio` 调用。其他电脑可将 [skill 目录](09_docs/skill/figure-studio)安装或链接到自己的 Codex skills 目录，并保持能够定位本工程。
+通过 `$figstudio` 调用。其他电脑可将 [skill 目录](09_docs/skill/figstudio)安装或链接到自己的 Codex skills 目录，并保持能够定位本工程。
 
-> 用 `$figure-studio` 绘制这份数据。用途：正文主图 / 补充图；输入文件：……；图型：……；分组颜色意义：……；独立单位、n、区间/P 定义：……；输出到：……。保留输入数据与统计语义，导出 PDF/SVG/PNG、参数和 QA 记录。
+> 用 `$figstudio` 绘制这份数据。用途：正文主图 / 补充图；输入文件：……；图型：……；分组颜色意义：……；独立单位、n、区间/P 定义：……；输出到：……。保留输入数据与统计语义，导出 PDF/SVG/PNG、参数和 QA 记录。
 
 ```r
 source("06_scripts/R/figstudio.R")

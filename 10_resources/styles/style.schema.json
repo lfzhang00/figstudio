@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "title": "Figure Studio merged style configuration",
+  "title": "figstudio merged style configuration",
   "type": "object",
   "required": [
     "version",

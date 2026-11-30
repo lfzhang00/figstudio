@@ -1,9 +1,9 @@
 ---
-name: figure-studio
-description: 用本地 Research Figure Studio 的 YAML 与 R/Python 模板绘制科研图片，正文 main 与补充 supplementary 分开。用于调用该工程或复用其图形规则；不用于一般文献检索或论文结果数值复现。
+name: figstudio
+description: 用本地 figstudio 的 YAML 与 R/Python 模板绘制科研图片，正文 main 与补充 supplementary 分开。用于调用该工程或复用其图形规则；不用于一般文献检索或论文结果数值复现。
 ---
 
-解析本 SKILL.md 的真实路径（含符号链接），从 `09_docs/skill/figure-studio` 向上定位含 `figstudio`、`README.md` 和 `10_resources/styles` 的工程根。若 skill 被独立复制，可先检查当前工作目录或 `FIGSTUDIO_ROOT` 指定工程；找不到时报告具体缺口，不新建空工程冒充已安装。
+解析本 SKILL.md 的真实路径（含符号链接），从 `09_docs/skill/figstudio` 向上定位含 `figstudio`、`README.md` 和 `10_resources/styles` 的工程根。若 skill 被独立复制，可先检查当前工作目录或 `FIGSTUDIO_ROOT` 指定工程；找不到时报告具体缺口，不新建空工程冒充已安装。
 
 先读 README.md、09_docs/calling_guide.md 和所需图型数据合同；`./figstudio list` 列出当前支持。R 为主，network/image_plate 使用 Python；共享 YAML，同一张最终图在一个后端完成，不安装重复环境。
 

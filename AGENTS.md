@@ -1,4 +1,4 @@
-# Research Figure Studio
+# figstudio
 
 先读 README.md、00_overview/index.html 与所需图型的数据合同。
 

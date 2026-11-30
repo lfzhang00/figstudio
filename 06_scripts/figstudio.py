@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Figure Studio: R-first scientific figure rendering."""
+"""figstudio: R-first scientific figure rendering."""
 from __future__ import annotations
 
 import argparse
@@ -303,7 +303,7 @@ def command_demo(args):
 
 
 def main(argv=None):
-    parser = argparse.ArgumentParser(description="Figure Studio: R-first main and supplementary scientific figures")
+    parser = argparse.ArgumentParser(description="figstudio: R-first main and supplementary scientific figures")
     sub = parser.add_subparsers(dest="command", required=True)
     sub.add_parser("list", help="List supported plot families and required columns")
     doctor = sub.add_parser("doctor", help="Check existing runtimes without installing anything")

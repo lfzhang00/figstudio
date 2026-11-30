@@ -53,7 +53,7 @@ def figure(path, caption, extra=''):
 
 def document(title, body, navigation='', interactive=False):
     script=f'<script>{JS}</script>' if interactive else ''
-    return f'<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{E(title)} · Research Figure Studio</title><style>{CSS}</style></head><body><header><div class="topline"><div class="wordmark">FIGURE STUDIO / RESEARCH</div><div class="edition">PERSONAL FIGURE TOOLKIT<br>{DATE} · R first / Python</div></div>{navigation}</header><main>{body}</main><footer><div><span>Research Figure Studio · 可复用科研图形规则</span><a href="#overview">回到顶部</a></div></footer>{script}</body></html>'
+    return f'<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{E(title)} · figstudio</title><style>{CSS}</style></head><body><header><div class="topline"><div class="wordmark">figstudio</div><div class="edition">PERSONAL FIGURE TOOLKIT<br>{DATE} · R first / Python</div></div>{navigation}</header><main>{body}</main><footer><div><span>figstudio · 可复用科研图形规则</span><a href="#overview">回到顶部</a></div></footer>{script}</body></html>'
 
 def page(index, title, lead, body):
     nav='<nav>'+''.join(f'<a class="{"active" if i==index else ""}" href="../{folder}/index.html">{i:02d} / {NAMES[i]}</a>' for i,folder in enumerate(SECTIONS))+'</nav>'
@@ -76,7 +76,7 @@ def main():
     scope = '<div class="scope"><div><b>11</b><span>图型 / R 为主</span></div><div><b>2</b><span>主图与补图配置</span></div><div><b>4</b><span>配色与布局分支</span></div><div><b>3</b><span>PDF / SVG / PNG</span></div></div>'
     swatches = '<div class="swatches">' + ''.join(f'<span style="background:{c}"></span>' for c in style['colors']['categorical']) + '</div>'
     controls = '<div class="controls" role="group" aria-label="选择图形用途"><button type="button" class="active" data-profile="main" aria-pressed="true">正文主图</button><button type="button" data-profile="supplementary" aria-pressed="false">补充图</button><span class="small" role="status" aria-live="polite">当前：<strong data-current-profile>正文主图</strong></span></div>'
-    prompt = '使用 $figure-studio 根据我的数据绘图。\n用途：正文主图 / 补充图\n输入文件、图型、颜色意义：……\n独立单位、n、区间/P 定义：……\n输出目录：……；导出 PDF/SVG/PNG、输入副本、参数和 QA。'
+    prompt = '使用 $figstudio 根据我的数据绘图。\n用途：正文主图 / 补充图\n输入文件、图型、颜色意义：……\n独立单位、n、区间/P 定义：……\n输出目录：……；导出 PDF/SVG/PNG、输入副本、参数和 QA。'
     command = './figstudio doctor\n./figstudio validate --spec 05_data/examples/forest.json\n./figstudio plot --spec 05_data/examples/forest.json --out 07_figures/my_demo/forest\n./figstudio compose --spec 05_data/examples/supplementary_grid.json --out 07_figures/my_demo/supplementary'
 
     overview = scope + swatches + controls + figure('07_figures/main/composition.png', '固定种子合成数据，仅作版式演示。', 'data-main="../07_figures/main/composition.png" data-supplementary="../07_figures/supplementary/composition.png"')
@@ -86,7 +86,7 @@ def main():
         [link('04_templates/index.html', '模板画廊'), '11 图型与主补切换'],
         [link('09_docs/calling_guide.md', '调用手册'), '真实输入与 R API'],
         [link('10_resources/styles/style.base.yaml', '风格配置'), '字体、颜色、线条与尺寸'],
-        [link('12_share/research_figure_studio_summary.html', '单文件使用摘要'), '两张组合示例与调用方式']]) + '</section>'
+        [link('12_share/figstudio_summary.html', '单文件使用摘要'), '两张组合示例与调用方式']]) + '</section>'
     overview += '<section class="band"><h2>图形检查</h2><p>' + qa_note + '</p><p>' + link('09_docs/final_qa.json', '示例 QA 记录') + ' · ' + link('09_docs/data_contract.md', '数据合同') + '</p></section>'
     page(0, '科研绘图，<br>按同一套规则复用', '正文与补充分开配置；R 为主、Python 补充；使用自己的数据生成可编辑图片。', overview)
 
@@ -134,18 +134,18 @@ def main():
     preview += figure('07_figures/main/composition.png', '合成组合示例，仅用于展示版式。', 'data-main="../07_figures/main/composition.png" data-supplementary="../07_figures/supplementary/composition.png"')
     preview += '<div class="downloads">' + ''.join(profile_link(f'07_figures/main/composition.{ext}', f'07_figures/supplementary/composition.{ext}', ext.upper()) for ext in ['pdf', 'svg', 'png']) + profile_link('05_data/examples/composition.json', '05_data/examples/supplementary_grid.json', '组合规格') + '</div></section>'
     gallery = controls + preview + '<div class="controls"><label for="template-filter">后端</label><select id="template-filter"><option value="all">全部</option><option value="r">R</option><option value="python">Python</option></select></div><p class="small">切换同步更新预览、下载与规格。单图沿用相同的字号和配色，外观可能一致；主补布局见上方组合预览。</p><div class="gallery">' + ''.join(cards) + '</div>'
-    gallery += '<section class="band"><h2>调用</h2><pre>./figstudio validate --spec my_figure.json\n./figstudio plot --spec my_figure.json --out 07_figures/my_study/figure1\n./figstudio compose --spec my_panels.json --out 07_figures/my_study/figure2</pre><p>' + link('09_docs/data_contract.md', '数据合同') + ' · ' + link('09_docs/skill/figure-studio/SKILL.md', 'skill') + '</p><div class="note">真实数据规格须移除演示标识；输入校验检查结构与必要统计定义，不代替统计分析。</div></section>'
+    gallery += '<section class="band"><h2>调用</h2><pre>./figstudio validate --spec my_figure.json\n./figstudio plot --spec my_figure.json --out 07_figures/my_study/figure1\n./figstudio compose --spec my_panels.json --out 07_figures/my_study/figure2</pre><p>' + link('09_docs/data_contract.md', '数据合同') + ' · ' + link('09_docs/skill/figstudio/SKILL.md', 'skill') + '</p><div class="note">真实数据规格须移除演示标识；输入校验检查结构与必要统计定义，不代替统计分析。</div></section>'
     page(4, '提供自己的数据，<br>调用同一套规则', '11 图型保留输入、参数、版本与图形检查记录。', gallery)
 
     nav = '<nav>' + ''.join(f'<a href="#{anchor}">{label}</a>' for anchor, label in [('overview', '概览'), ('main', '正文示例'), ('supp', '补图示例'), ('use', '调用方式'), ('limits', '图形检查')]) + '</nav>'
-    body = '<div id="overview" class="kicker">RESEARCH FIGURE STUDIO</div><h1>个人科研绘图工具</h1><p class="lead">R 为主、Python 补充；正文与补充图独立配置。</p>' + nav + scope
+    body = '<div id="overview" class="kicker">figstudio</div><h1>个人科研绘图工具</h1><p class="lead">R 为主、Python 补充；正文与补充图独立配置。</p>' + nav + scope
     body += '<section class="band"><h2>配置与输出</h2><p>11 种图型、4 个风格分支，导出 PDF、可编辑 SVG 与 PNG。YAML 保存字体、配色、点线和布局；JSON 指定输入与图型。每次绘图保留输入副本、参数和 QA。</p></section>'
     for ident, label, caption in [('main', '正文主图', '四面板合成演示，各面板仅展示对应图型。'), ('supp', '补充图', '六个合成终点，y 轴独立；不跨面板比较效应高度。')]:
         profile = 'main' if ident == 'main' else 'supplementary'
         body += f'<section id="{ident}" class="band"><h2>{label}</h2><figure><img src="{embedded(ROOT / f"07_figures/{profile}/composition.png")}" alt="{E(caption)}"><figcaption>{caption}</figcaption></figure></section>'
     body += '<section id="use" class="band"><h2>调用方式</h2><pre>' + E(prompt) + '</pre><p>R 提供九种通用模板及多面板组合；Python 提供显式坐标网络与图像面板。此文件包含使用摘要与两张合成示例，绘图需完整工程及运行环境。</p></section>'
     body += '<section id="limits" class="band"><h2>图形检查</h2><p>' + qa_note + '</p><p>数据和统计定义由输入提供；不自动拟合、检验、补 P/CI/AUC、聚类、标准化或删行。专门脑表面、Manhattan/QQ、UpSet/Venn、UMAP 编码与生存风险表需增加模板。</p></section>'
-    share = ROOT / '12_share/research_figure_studio_summary.html'
+    share = ROOT / '12_share/figstudio_summary.html'
     share.parent.mkdir(exist_ok=True)
     share.write_text(document('使用摘要', body), encoding='utf-8')
     print(json.dumps({'sections': 5, 'share_file': str(share.relative_to(ROOT)), 'share_bytes': share.stat().st_size}, ensure_ascii=False))

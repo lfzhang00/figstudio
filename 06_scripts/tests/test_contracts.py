@@ -24,7 +24,7 @@ from contracts import ContractError, REGISTRY, read_table, validate_data
 
 class DataContracts(unittest.TestCase):
     def setUp(self):
-        self.tmp = tempfile.TemporaryDirectory(prefix="figure_studio-contract-")
+        self.tmp = tempfile.TemporaryDirectory(prefix="figstudio-contract-")
         self.addCleanup(self.tmp.cleanup)
         self.folder = Path(self.tmp.name)
         self.nodes = self.folder / "nodes.csv"
@@ -292,7 +292,7 @@ class DataContracts(unittest.TestCase):
 
 class TableContracts(unittest.TestCase):
     def setUp(self):
-        self.tmp = tempfile.TemporaryDirectory(prefix="figure_studio-table-")
+        self.tmp = tempfile.TemporaryDirectory(prefix="figstudio-table-")
         self.addCleanup(self.tmp.cleanup)
         self.path = Path(self.tmp.name) / "input.csv"
 
@@ -320,7 +320,7 @@ class CliContracts(unittest.TestCase):
     """Bad scientific input must fail before any rendering or output claims."""
 
     def setUp(self):
-        self.tmp = tempfile.TemporaryDirectory(prefix="figure_studio-cli-")
+        self.tmp = tempfile.TemporaryDirectory(prefix="figstudio-cli-")
         self.addCleanup(self.tmp.cleanup)
         self.folder = Path(self.tmp.name)
         self.cli = PROJECT / "06_scripts" / "figstudio.py"

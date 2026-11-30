@@ -142,7 +142,7 @@ def main():
                      json.dumps(str(folder / "csv17_original_hex.json")) + ", auto_unbox = TRUE)\n")
     capture = folder / "r_direct.backend-input.json"
     import importlib.util
-    spec = importlib.util.spec_from_file_location("figure_studio_cli", CLI)
+    spec = importlib.util.spec_from_file_location("figstudio_cli", CLI)
     cli = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(cli)
     runtime = cli.runtime("Rscript")

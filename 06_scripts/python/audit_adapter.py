@@ -23,7 +23,7 @@ from typing import Any
 
 
 UPSTREAM_PATH = Path(__file__).resolve().parents[1] / "qa_tools" / "audit_figure_collisions.py"
-_spec = importlib.util.spec_from_file_location("_figure_studio_collision_upstream", UPSTREAM_PATH)
+_spec = importlib.util.spec_from_file_location("_figstudio_collision_upstream", UPSTREAM_PATH)
 if _spec is None or _spec.loader is None:
     raise RuntimeError(f"Cannot load vendored collision auditor: {UPSTREAM_PATH}")
 upstream = importlib.util.module_from_spec(_spec)

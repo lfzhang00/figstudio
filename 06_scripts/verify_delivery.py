@@ -66,7 +66,7 @@ def main():
     if [p.name for p in (ROOT/'00_overview').glob('*.html')]!=['index.html']:failures.append('Overview must contain one index.html')
     shares=list((ROOT/'12_share').glob('*.html'))
     if len(shares)!=1:failures.append('Expected one current share HTML')
-    share=ROOT/'12_share/research_figure_studio_summary.html'
+    share=ROOT/'12_share/figstudio_summary.html'
     soup=BeautifulSoup(share.read_text(),'html.parser')
     if len(soup.find_all('img'))!=2:failures.append('Share should contain two selected synthetic images')
     for element in soup.select('[src],[srcset],link[href],iframe,object,embed'):
