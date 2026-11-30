@@ -1,0 +1,11 @@
+#!/bin/sh
+# Portable launcher; FIGSTUDIO_PYTHON takes precedence over local discovery.
+set -eu
+ROOT=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
+if [ -n "${FIGSTUDIO_PYTHON:-}" ]; then
+  exec "$FIGSTUDIO_PYTHON" "$ROOT/06_scripts/figstudio.py" "$@"
+elif [ -x "$HOME/miniconda3/envs/py3.11/bin/python" ]; then
+  exec "$HOME/miniconda3/envs/py3.11/bin/python" "$ROOT/06_scripts/figstudio.py" "$@"
+else
+  exec python3 "$ROOT/06_scripts/figstudio.py" "$@"
+fi

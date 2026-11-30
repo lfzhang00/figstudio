@@ -1,0 +1,163 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Figure Studio merged style configuration",
+  "type": "object",
+  "required": [
+    "version",
+    "profile",
+    "typography",
+    "colors",
+    "marks",
+    "layout",
+    "export"
+  ],
+  "properties": {
+    "version": {
+      "type": "string"
+    },
+    "profile": {
+      "enum": [
+        "base",
+        "main",
+        "supplementary"
+      ]
+    },
+    "typography": {
+      "type": "object",
+      "required": [
+        "family",
+        "base_pt",
+        "tick_pt",
+        "caption_pt"
+      ],
+      "properties": {
+        "family": {
+          "type": "string",
+          "minLength": 1
+        },
+        "base_pt": {
+          "type": "number",
+          "minimum": 5
+        },
+        "axis_pt": {
+          "type": "number",
+          "minimum": 5
+        },
+        "tick_pt": {
+          "type": "number",
+          "minimum": 5
+        },
+        "legend_pt": {
+          "type": "number",
+          "minimum": 5
+        },
+        "title_pt": {
+          "type": "number",
+          "minimum": 5
+        },
+        "panel_pt": {
+          "type": "number",
+          "minimum": 5
+        },
+        "caption_pt": {
+          "type": "number",
+          "minimum": 5
+        }
+      }
+    },
+    "colors": {
+      "type": "object",
+      "required": [
+        "categorical",
+        "background",
+        "text",
+        "positive",
+        "negative"
+      ],
+      "properties": {
+        "categorical": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "pattern": "^#[0-9a-fA-F]{6}$"
+          }
+        },
+        "sequential": {
+          "type": "array",
+          "minItems": 2,
+          "items": {
+            "type": "string",
+            "pattern": "^#[0-9a-fA-F]{6}$"
+          }
+        },
+        "diverging": {
+          "type": "array",
+          "minItems": 3,
+          "maxItems": 3,
+          "items": {
+            "type": "string",
+            "pattern": "^#[0-9a-fA-F]{6}$"
+          }
+        }
+      },
+      "additionalProperties": {
+        "type": [
+          "string",
+          "array"
+        ]
+      }
+    },
+    "marks": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "number",
+        "minimum": 0
+      }
+    },
+    "layout": {
+      "type": "object",
+      "required": [
+        "gap_mm",
+        "single_width_mm",
+        "single_height_mm",
+        "columns"
+      ],
+      "properties": {
+        "gap_mm": {
+          "type": "number",
+          "minimum": 0
+        },
+        "single_width_mm": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "single_height_mm": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "composite_width_mm": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "composite_height_mm": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "columns": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "panel_labels": {
+          "enum": [
+            "lowercase",
+            "uppercase"
+          ]
+        }
+      }
+    },
+    "export": {
+      "type": "object"
+    }
+  }
+}

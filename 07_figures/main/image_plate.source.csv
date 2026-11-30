@@ -1,0 +1,3 @@
+label,path,sha256
+Calibration pattern A,./05_data/examples/images/calibration_a.png,245a60126ea8a2f2a5359511eda76a2fa8648234ea1a81dd6dd222e3ca71260f
+Calibration pattern B,./05_data/examples/images/calibration_b.png,9c4e0c9803661bbd441b2c5000d12d4bb47891d6b2971c96caf6f2e2f9fb127c

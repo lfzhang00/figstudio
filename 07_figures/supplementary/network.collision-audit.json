@@ -1,0 +1,99 @@
+{
+  "pdf": "./07_figures/supplementary/network.pdf",
+  "auditable": true,
+  "verdict": "PASS",
+  "page_count": 1,
+  "visible_text_box_count": 13,
+  "text_trace_count": 13,
+  "stroke_path_count": 22,
+  "filled_region_count": 11,
+  "image_region_count": 0,
+  "summary": {
+    "fail": 0,
+    "warn": 0,
+    "contained_fill_overlays": 0,
+    "contained_image_overlays": 0
+  },
+  "thresholds": {
+    "text_inset_pt": 0.6,
+    "min_overlap_ratio": 0.05,
+    "clipping_tolerance_pt": 0.5
+  },
+  "findings": [],
+  "adapter": {
+    "name": "character-baseline-run-oriented-v2",
+    "upstream_module": "audit_figure_collisions.py",
+    "scope": "Text-run extraction and oriented glyph-quad comparisons; collision thresholds are unchanged. Fill/image-edge and clipping checks remain upstream.",
+    "extraction_diagnostics": [
+      {
+        "page": 1,
+        "upstream_visible_text_box_count": 13,
+        "raw_text_trace_count": 13,
+        "adapted_visible_text_run_count": 13,
+        "adapted_text_trace_count": 13,
+        "rotated_text_run_count": 0,
+        "baseline_splits": 0,
+        "gap_splits": 0,
+        "backtrack_splits": 0
+      }
+    ],
+    "oriented_geometry_diagnostics": [
+      {
+        "page": 1,
+        "rotated_pair_comparisons": 0,
+        "rotated_text_collisions": 0
+      }
+    ],
+    "upstream_verdict": "PASS",
+    "upstream_summary": {
+      "fail": 0,
+      "warn": 0,
+      "contained_fill_overlays": 0,
+      "contained_image_overlays": 0
+    }
+  },
+  "upstream_report": {
+    "pdf": "./07_figures/supplementary/network.pdf",
+    "auditable": true,
+    "verdict": "PASS",
+    "page_count": 1,
+    "visible_text_box_count": 13,
+    "text_trace_count": 13,
+    "stroke_path_count": 22,
+    "filled_region_count": 11,
+    "image_region_count": 0,
+    "summary": {
+      "fail": 0,
+      "warn": 0,
+      "contained_fill_overlays": 0,
+      "contained_image_overlays": 0
+    },
+    "thresholds": {
+      "text_inset_pt": 0.6,
+      "min_overlap_ratio": 0.05,
+      "clipping_tolerance_pt": 0.5
+    },
+    "findings": []
+  },
+  "difference_report": {
+    "pdf": "./07_figures/supplementary/network.pdf",
+    "upstream_verdict": "PASS",
+    "adapted_verdict": "PASS",
+    "upstream_summary": {
+      "fail": 0,
+      "warn": 0,
+      "contained_fill_overlays": 0,
+      "contained_image_overlays": 0
+    },
+    "adapted_summary": {
+      "fail": 0,
+      "warn": 0,
+      "contained_fill_overlays": 0,
+      "contained_image_overlays": 0
+    },
+    "thresholds_unchanged": true,
+    "upstream_only_findings": [],
+    "adapted_only_findings": [],
+    "interpretation": "Text extraction and rotated-text geometry are refined. A finding absent after refinement is not automatically proven false; final-size visual review remains required."
+  }
+}

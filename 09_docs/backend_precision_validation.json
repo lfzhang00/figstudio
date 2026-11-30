@@ -1,0 +1,37 @@
+{
+  "cli_single": {
+    "captured_builds": 1,
+    "volcano_builds": 1,
+    "p_min": 1e-40,
+    "effect": 0.12345678912345678,
+    "effect_and_p_data_exact_as_double": true,
+    "threshold_relative_error": 0.0,
+    "point_y": 40,
+    "status": "PASS"
+  },
+  "cli_composition": {
+    "captured_builds": 2,
+    "volcano_builds": 2,
+    "p_min": 1e-40,
+    "effect": 0.12345678912345678,
+    "effect_and_p_data_exact_as_double": true,
+    "threshold_relative_error": 0.0,
+    "point_y": 40,
+    "status": "PASS"
+  },
+  "r_direct": {
+    "captured_builds": 1,
+    "volcano_builds": 1,
+    "p_min": 1e-40,
+    "effect": 0.12345678912345678,
+    "effect_and_p_data_exact_as_double": true,
+    "threshold_relative_error": 1.715241732083416e-15,
+    "point_y": 40,
+    "status": "PASS"
+  },
+  "csv17_roundtrip": {
+    "status": "PASS",
+    "exact_as_double": true,
+    "n_values": 4
+  }
+}

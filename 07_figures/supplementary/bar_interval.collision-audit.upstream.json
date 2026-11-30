@@ -1,0 +1,182 @@
+{
+  "pdf": "./07_figures/supplementary/bar_interval.pdf",
+  "auditable": true,
+  "verdict": "FIX BEFORE DELIVERY",
+  "page_count": 1,
+  "visible_text_box_count": 12,
+  "text_trace_count": 13,
+  "stroke_path_count": 22,
+  "filled_region_count": 12,
+  "image_region_count": 0,
+  "summary": {
+    "fail": 6,
+    "warn": 1,
+    "contained_fill_overlays": 1,
+    "contained_image_overlays": 0
+  },
+  "thresholds": {
+    "text_inset_pt": 0.6,
+    "min_overlap_ratio": 0.05,
+    "clipping_tolerance_pt": 0.5
+  },
+  "findings": [
+    {
+      "severity": "FAIL",
+      "kind": "text-text",
+      "page": 1,
+      "message": "Text boxes overlap by 100.0% of the smaller box",
+      "text": "0.0",
+      "text_bbox": [
+        20.48828125,
+        56.410587310791016,
+        30.102771759033203,
+        182.29730224609375
+      ],
+      "other_text": "0.3",
+      "other_bbox": [
+        20.48828125,
+        135.38897705078125,
+        30.101781845092773,
+        142.6429901123047
+      ],
+      "object_count": 1,
+      "object_indexes": []
+    },
+    {
+      "severity": "FAIL",
+      "kind": "text-text",
+      "page": 1,
+      "message": "Text boxes overlap by 100.0% of the smaller box",
+      "text": "0.0",
+      "text_bbox": [
+        20.48828125,
+        56.410587310791016,
+        30.102771759033203,
+        182.29730224609375
+      ],
+      "other_text": "0.6",
+      "other_bbox": [
+        20.48828125,
+        95.59601593017578,
+        30.101781845092773,
+        102.85001373291016
+      ],
+      "object_count": 1,
+      "object_indexes": []
+    },
+    {
+      "severity": "FAIL",
+      "kind": "text-text",
+      "page": 1,
+      "message": "Text boxes overlap by 91.6% of the smaller box",
+      "text": "0.0",
+      "text_bbox": [
+        20.48828125,
+        56.410587310791016,
+        30.102771759033203,
+        182.29730224609375
+      ],
+      "other_text": "0.9",
+      "other_bbox": [
+        20.48828125,
+        55.79914474487305,
+        30.101781845092773,
+        63.05314636230469
+      ],
+      "object_count": 1,
+      "object_indexes": []
+    },
+    {
+      "severity": "FAIL",
+      "kind": "text-text",
+      "page": 1,
+      "message": "Text boxes overlap by 89.6% of the smaller box",
+      "text": "A",
+      "text_bbox": [
+        62.97265625,
+        189.62152099609375,
+        218.43490600585938,
+        196.12152099609375
+      ],
+      "other_text": "B",
+      "other_bbox": [
+        113.3736572265625,
+        189.01007080078125,
+        117.70915985107422,
+        196.2640838623047
+      ],
+      "object_count": 1,
+      "object_indexes": []
+    },
+    {
+      "severity": "FAIL",
+      "kind": "text-text",
+      "page": 1,
+      "message": "Text boxes overlap by 89.6% of the smaller box",
+      "text": "A",
+      "text_bbox": [
+        62.97265625,
+        189.62152099609375,
+        218.43490600585938,
+        196.12152099609375
+      ],
+      "other_text": "C",
+      "other_bbox": [
+        163.3203125,
+        189.01007080078125,
+        168.0133056640625,
+        196.2640838623047
+      ],
+      "object_count": 1,
+      "object_indexes": []
+    },
+    {
+      "severity": "FAIL",
+      "kind": "text-text",
+      "page": 1,
+      "message": "Text boxes overlap by 89.6% of the smaller box",
+      "text": "A",
+      "text_bbox": [
+        62.97265625,
+        189.62152099609375,
+        218.43490600585938,
+        196.12152099609375
+      ],
+      "other_text": "D",
+      "other_bbox": [
+        213.74081420898438,
+        189.01007080078125,
+        218.43380737304688,
+        196.2640838623047
+      ],
+      "object_count": 1,
+      "object_indexes": []
+    },
+    {
+      "severity": "WARN",
+      "kind": "text-fill-edge",
+      "page": 1,
+      "message": "Text partially overlaps the edge of 3 filled region(s)",
+      "text": "CategoryB",
+      "text_bbox": [
+        134.35328674316406,
+        9.87152099609375,
+        188.13424682617188,
+        16.37152099609375
+      ],
+      "other_text": null,
+      "other_bbox": [
+        93.37100219726562,
+        8.503999710083008,
+        187.83999633789062,
+        22.67599868774414
+      ],
+      "object_count": 3,
+      "object_indexes": [
+        29000,
+        32000,
+        33000
+      ]
+    }
+  ]
+}

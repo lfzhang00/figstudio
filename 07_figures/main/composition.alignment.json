@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "applicable": true,
+  "auditable": true,
+  "verdict": "PASS",
+  "backend": "r-patchwork",
+  "summary": {
+    "fail": 0,
+    "warn": 0,
+    "comparisons": 4,
+    "exemptions": 0
+  },
+  "tolerances": {
+    "alignment_pt": 1.5,
+    "gutter_pt": 1.5
+  },
+  "layout": {
+    "schema_version": 1,
+    "backend": "r-patchwork",
+    "figure": {
+      "width_pt": 518.740157480315,
+      "height_pt": 447.874015748032
+    },
+    "panels": [
+      {
+        "id": "a",
+        "bbox_pt": [
+          66.553054000255,
+          261.870686696541,
+          254.830708661417,
+          405.51434090664
+        ],
+        "viewport": "ROOT::layout::panel-1.11-9-11-9",
+        "grid_id": "ROOT::layout",
+        "row_start": 10,
+        "row_stop": 11,
+        "col_start": 8,
+        "col_stop": 9
+      },
+      {
+        "id": "b",
+        "bbox_pt": [
+          318.383762661672,
+          261.870686696541,
+          506.661417322835,
+          405.51434090664
+        ],
+        "viewport": "ROOT::layout::panel-2.11-24-11-24",
+        "grid_id": "ROOT::layout",
+        "row_start": 10,
+        "row_stop": 11,
+        "col_start": 23,
+        "col_stop": 24
+      },
+      {
+        "id": "c",
+        "bbox_pt": [
+          66.553054000255,
+          44.039978035124,
+          254.830708661417,
+          187.683632245222
+        ],
+        "viewport": "ROOT::layout::panel-3.29-9-29-9",
+        "grid_id": "ROOT::layout",
+        "row_start": 28,
+        "row_stop": 29,
+        "col_start": 8,
+        "col_stop": 9
+      },
+      {
+        "id": "d",
+        "bbox_pt": [
+          318.383762661672,
+          44.039978035124,
+          506.661417322835,
+          187.683632245222
+        ],
+        "viewport": "ROOT::layout::panel-4.29-24-29-24",
+        "grid_id": "ROOT::layout",
+        "row_start": 28,
+        "row_stop": 29,
+        "col_start": 23,
+        "col_stop": 24
+      }
+    ],
+    "row_groups": [
+      {
+        "id": "inferred-row-1",
+        "panels": [
+          "a",
+          "b"
+        ]
+      },
+      {
+        "id": "inferred-row-2",
+        "panels": [
+          "c",
+          "d"
+        ]
+      }
+    ],
+    "column_groups": [
+      {
+        "id": "inferred-column-1",
+        "panels": [
+          "a",
+          "c"
+        ]
+      },
+      {
+        "id": "inferred-column-2",
+        "panels": [
+          "b",
+          "d"
+        ]
+      }
+    ],
+    "boundary_groups": [],
+    "exemptions": []
+  },
+  "findings": []
+}

@@ -1,0 +1,101 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<svg xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' width='255.12pt' height='215.43pt' viewBox='0 0 255.12 215.43'>
+<g class='svglite'>
+<defs>
+  <style type='text/css'><![CDATA[
+    .svglite line, .svglite polyline, .svglite polygon, .svglite path, .svglite rect, .svglite circle {
+      fill: none;
+      stroke: #000000;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      stroke-miterlimit: 10.00;
+    }
+    .svglite text {
+      white-space: pre;
+    }
+    .svglite g.glyphgroup path {
+      fill: inherit;
+      stroke: none;
+    }
+  ]]></style>
+</defs>
+<rect width='100%' height='100%' style='stroke: none; fill: #FFFFFF;'/>
+<defs>
+  <clipPath id='cpMC4wMHwyNTUuMTJ8MC4wMHwyMTUuNDM='>
+    <rect x='0.00' y='0.00' width='255.12' height='215.43' />
+  </clipPath>
+</defs>
+<g clip-path='url(#cpMC4wMHwyNTUuMTJ8MC4wMHwyMTUuNDM=)'>
+<rect x='0.00' y='0.00' width='255.12' height='215.43' style='stroke-width: 0.68; stroke: none; fill: #FFFFFF;' />
+</g>
+<defs>
+  <clipPath id='cpNDUuNjF8MjQ2LjYxfDI5LjY1fDE3Ny42Mw=='>
+    <rect x='45.61' y='29.65' width='201.01' height='147.98' />
+  </clipPath>
+</defs>
+<g clip-path='url(#cpNDUuNjF8MjQ2LjYxfDI5LjY1fDE3Ny42Mw==)'>
+<rect x='45.61' y='29.65' width='201.01' height='147.98' style='stroke-width: 0.68; stroke: none; fill: #FFFFFF;' />
+<rect x='45.61' y='43.65' width='201.01' height='21.54' style='stroke-width: 0.68; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #F1F1F1;' />
+<rect x='45.61' y='86.73' width='201.01' height='21.54' style='stroke-width: 0.68; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #F1F1F1;' />
+<rect x='45.61' y='129.81' width='201.01' height='21.54' style='stroke-width: 0.68; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #F1F1F1;' />
+<line x1='143.13' y1='177.63' x2='143.13' y2='29.65' style='stroke-width: 0.53; stroke: #777777; stroke-dasharray: 4.00,4.00; stroke-linecap: butt;' />
+<polyline points='127.52,55.93 127.52,52.91 ' style='stroke-width: 0.75; stroke: #3552A4; stroke-linecap: butt;' />
+<polyline points='127.52,54.42 54.74,54.42 ' style='stroke-width: 0.75; stroke: #3552A4; stroke-linecap: butt;' />
+<polyline points='54.74,55.93 54.74,52.91 ' style='stroke-width: 0.75; stroke: #3552A4; stroke-linecap: butt;' />
+<polyline points='159.78,77.47 159.78,74.45 ' style='stroke-width: 0.75; stroke: #DB5143; stroke-linecap: butt;' />
+<polyline points='159.78,75.96 86.90,75.96 ' style='stroke-width: 0.75; stroke: #DB5143; stroke-linecap: butt;' />
+<polyline points='86.90,77.47 86.90,74.45 ' style='stroke-width: 0.75; stroke: #DB5143; stroke-linecap: butt;' />
+<polyline points='214.00,99.01 214.00,95.99 ' style='stroke-width: 0.75; stroke: #3552A4; stroke-linecap: butt;' />
+<polyline points='214.00,97.50 141.24,97.50 ' style='stroke-width: 0.75; stroke: #3552A4; stroke-linecap: butt;' />
+<polyline points='141.24,99.01 141.24,95.99 ' style='stroke-width: 0.75; stroke: #3552A4; stroke-linecap: butt;' />
+<polyline points='187.72,120.55 187.72,117.53 ' style='stroke-width: 0.75; stroke: #DB5143; stroke-linecap: butt;' />
+<polyline points='187.72,119.04 114.99,119.04 ' style='stroke-width: 0.75; stroke: #DB5143; stroke-linecap: butt;' />
+<polyline points='114.99,120.55 114.99,117.53 ' style='stroke-width: 0.75; stroke: #DB5143; stroke-linecap: butt;' />
+<polyline points='145.41,142.09 145.41,139.07 ' style='stroke-width: 0.75; stroke: #3552A4; stroke-linecap: butt;' />
+<polyline points='145.41,140.58 72.76,140.58 ' style='stroke-width: 0.75; stroke: #3552A4; stroke-linecap: butt;' />
+<polyline points='72.76,142.09 72.76,139.07 ' style='stroke-width: 0.75; stroke: #3552A4; stroke-linecap: butt;' />
+<polyline points='237.48,163.63 237.48,160.61 ' style='stroke-width: 0.75; stroke: #DB5143; stroke-linecap: butt;' />
+<polyline points='237.48,162.12 164.74,162.12 ' style='stroke-width: 0.75; stroke: #DB5143; stroke-linecap: butt;' />
+<polyline points='164.74,163.63 164.74,160.61 ' style='stroke-width: 0.75; stroke: #DB5143; stroke-linecap: butt;' />
+<polygon points='89.19,56.46 93.27,56.46 93.27,52.38 89.19,52.38 ' style='stroke-width: 0.45; stroke: none; fill: #3552A4;' />
+<polygon points='121.39,78.00 125.47,78.00 125.47,73.92 121.39,73.92 ' style='stroke-width: 0.45; stroke: none; fill: #DB5143;' />
+<polygon points='175.66,99.54 179.74,99.54 179.74,95.46 175.66,95.46 ' style='stroke-width: 0.45; stroke: none; fill: #3552A4;' />
+<polygon points='149.28,121.08 153.36,121.08 153.36,117.00 149.28,117.00 ' style='stroke-width: 0.45; stroke: none; fill: #DB5143;' />
+<polygon points='107.14,142.62 111.22,142.62 111.22,138.54 107.14,138.54 ' style='stroke-width: 0.45; stroke: none; fill: #3552A4;' />
+<polygon points='199.08,164.16 203.16,164.16 203.16,160.08 199.08,160.08 ' style='stroke-width: 0.45; stroke: none; fill: #DB5143;' />
+</g>
+<g clip-path='url(#cpMC4wMHwyNTUuMTJ8MC4wMHwyMTUuNDM=)'>
+<polyline points='45.61,177.63 45.61,29.65 ' style='stroke-width: 0.47; stroke: #252525; stroke-linecap: square;' />
+<text x='41.38' y='56.75' text-anchor='end' style='font-size: 6.50px;fill: #202020; font-family: "Arial";' textLength='32.16px' lengthAdjust='spacingAndGlyphs'>Outcome A</text>
+<text x='41.38' y='78.29' text-anchor='end' style='font-size: 6.50px;fill: #202020; font-family: "Arial";' textLength='32.52px' lengthAdjust='spacingAndGlyphs'>Outcome B</text>
+<text x='41.38' y='99.83' text-anchor='end' style='font-size: 6.50px;fill: #202020; font-family: "Arial";' textLength='32.88px' lengthAdjust='spacingAndGlyphs'>Outcome C</text>
+<text x='41.38' y='121.37' text-anchor='end' style='font-size: 6.50px;fill: #202020; font-family: "Arial";' textLength='32.88px' lengthAdjust='spacingAndGlyphs'>Outcome D</text>
+<text x='41.38' y='142.91' text-anchor='end' style='font-size: 6.50px;fill: #202020; font-family: "Arial";' textLength='32.52px' lengthAdjust='spacingAndGlyphs'>Outcome E</text>
+<text x='41.38' y='164.45' text-anchor='end' style='font-size: 6.50px;fill: #202020; font-family: "Arial";' textLength='32.16px' lengthAdjust='spacingAndGlyphs'>Outcome F</text>
+<polyline points='42.77,54.42 45.61,54.42 ' style='stroke-width: 0.47; stroke: #252525; stroke-linecap: butt;' />
+<polyline points='42.77,75.96 45.61,75.96 ' style='stroke-width: 0.47; stroke: #252525; stroke-linecap: butt;' />
+<polyline points='42.77,97.50 45.61,97.50 ' style='stroke-width: 0.47; stroke: #252525; stroke-linecap: butt;' />
+<polyline points='42.77,119.04 45.61,119.04 ' style='stroke-width: 0.47; stroke: #252525; stroke-linecap: butt;' />
+<polyline points='42.77,140.58 45.61,140.58 ' style='stroke-width: 0.47; stroke: #252525; stroke-linecap: butt;' />
+<polyline points='42.77,162.12 45.61,162.12 ' style='stroke-width: 0.47; stroke: #252525; stroke-linecap: butt;' />
+<polyline points='45.61,177.63 246.61,177.63 ' style='stroke-width: 0.47; stroke: #252525; stroke-linecap: square;' />
+<polyline points='68.62,180.47 68.62,177.63 ' style='stroke-width: 0.47; stroke: #252525; stroke-linecap: butt;' />
+<polyline points='96.52,180.47 96.52,177.63 ' style='stroke-width: 0.47; stroke: #252525; stroke-linecap: butt;' />
+<polyline points='143.13,180.47 143.13,177.63 ' style='stroke-width: 0.47; stroke: #252525; stroke-linecap: butt;' />
+<text x='68.62' y='186.52' text-anchor='middle' style='font-size: 6.50px;fill: #202020; font-family: "Arial";' textLength='9.03px' lengthAdjust='spacingAndGlyphs'>0.7</text>
+<text x='96.52' y='186.52' text-anchor='middle' style='font-size: 6.50px;fill: #202020; font-family: "Arial";' textLength='9.03px' lengthAdjust='spacingAndGlyphs'>0.8</text>
+<text x='143.13' y='186.52' text-anchor='middle' style='font-size: 6.50px;fill: #202020; font-family: "Arial";' textLength='9.03px' lengthAdjust='spacingAndGlyphs'>1.0</text>
+<text x='146.11' y='196.88' text-anchor='middle' style='font-size: 7.00px;fill: #202020; font-family: "Arial";' textLength='38.11px' lengthAdjust='spacingAndGlyphs'>Hazard ratio</text>
+<rect x='108.73' y='8.50' width='74.77' height='14.17' style='stroke-width: 0.68; stroke: none; fill: #FFFFFF;' />
+<rect x='108.73' y='8.50' width='8.50' height='8.50' style='stroke-width: 0.68; stroke: none; fill: #FFFFFF;' />
+<line x1='109.58' y1='12.76' x2='116.38' y2='12.76' style='stroke-width: 0.75; stroke: #3552A4; stroke-linecap: butt;' />
+<polygon points='110.94,14.80 115.02,14.80 115.02,10.72 110.94,10.72 ' style='stroke-width: 0.45; stroke: none; fill: #3552A4;' />
+<rect x='147.68' y='8.50' width='8.50' height='8.50' style='stroke-width: 0.68; stroke: none; fill: #FFFFFF;' />
+<line x1='148.53' y1='12.76' x2='155.33' y2='12.76' style='stroke-width: 0.75; stroke: #DB5143; stroke-linecap: butt;' />
+<polygon points='149.89,14.80 153.97,14.80 153.97,10.72 149.89,10.72 ' style='stroke-width: 0.45; stroke: none; fill: #DB5143;' />
+<text x='120.72' y='15.09' style='font-size: 6.50px;fill: #202020; font-family: "Arial";' textLength='23.47px' lengthAdjust='spacingAndGlyphs'>Model A</text>
+<text x='159.67' y='15.09' style='font-size: 6.50px;fill: #202020; font-family: "Arial";' textLength='23.83px' lengthAdjust='spacingAndGlyphs'>Model B</text>
+<text x='45.61' y='205.77' style='font-size: 5.50px;fill: #686868; font-family: "Arial";' textLength='87.09px' lengthAdjust='spacingAndGlyphs'>Synthetic data | style demonstration</text>
+</g>
+</g>
+</svg>

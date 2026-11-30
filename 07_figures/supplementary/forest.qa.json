@@ -1,0 +1,17 @@
+{
+  "status": "REVIEW_REQUIRED",
+  "text_exit_code": 0,
+  "collision_exit_code": 0,
+  "text_status": "PASS",
+  "collision_status": "REVIEW REQUIRED",
+  "alignment_report": "forest.alignment.json",
+  "scope": "Geometry and glyph preflight. Visual/scientific review remains necessary.",
+  "human_review": "reviewed_final_pdf_no_blocking_visual_issue",
+  "visual_review_scope": "Actual final PDF raster previews; all 27 reviewed in contact sheets, with detailed reviews of composite, heatmap, volcano and style variants.",
+  "visual_review_date": "2026-11-28",
+  "remaining_warning_kinds": [
+    "text-fill-edge"
+  ],
+  "visual_notes": "Automatic WARN remains. Legend text/background and colour-bar image-edge bounds show no visible occlusion; volcano label is close to its point but readable, with no stroked-path FAIL. New data/layout requires fresh review.",
+  "reviewed_pdf_sha256": "842e504a33baf2007f6faf1b6e8a30d8455152edc8c127b5376ab1d7ae5b4d54"
+}

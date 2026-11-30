@@ -1,0 +1,16 @@
+{
+  "type": "trajectory",
+  "data": "supplementary_outcome_03.csv",
+  "profile": "supplementary",
+  "options": {
+    "title": "Outcome C",
+    "x_label": "Axis (a.u.)",
+    "y_label": "Estimate",
+    "interval_definition": "Synthetic illustrative band",
+    "demo": true
+  },
+  "metadata": {
+    "data_kind": "synthetic",
+    "seed": 20261128
+  }
+}

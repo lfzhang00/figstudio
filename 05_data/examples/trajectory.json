@@ -1,0 +1,16 @@
+{
+  "type": "trajectory",
+  "data": "trajectory.csv",
+  "profile": "main",
+  "options": {
+    "interval_definition": "Synthetic illustrative band, not estimated from observations",
+    "x_label": "Measurement axis (a.u.)",
+    "y_label": "Precomputed estimate",
+    "demo": true
+  },
+  "metadata": {
+    "data_kind": "synthetic",
+    "seed": 20261128,
+    "scope": "Synthetic plotting demonstration; not study results"
+  }
+}

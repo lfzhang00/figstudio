@@ -1,0 +1,4 @@
+{
+  "python": "/path/to/python",
+  "Rscript": "/path/to/Rscript"
+}

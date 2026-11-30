@@ -1,0 +1,17 @@
+{
+  "type": "scatter",
+  "data": "../scatter.csv",
+  "profile": "main",
+  "options": {
+    "x_label": "Measurement A (a.u.)",
+    "y_label": "Measurement B (a.u.)",
+    "demo": true
+  },
+  "metadata": {
+    "data_kind": "synthetic",
+    "seed": 20261128,
+    "n_independent": 160,
+    "unit_definition": "160 generated independent IDs, no human samples"
+  },
+  "family": "legacy_dense_dark"
+}

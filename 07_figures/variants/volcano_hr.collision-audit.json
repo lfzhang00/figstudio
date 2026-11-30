@@ -1,0 +1,867 @@
+{
+  "pdf": "./07_figures/variants/volcano_hr.pdf",
+  "auditable": true,
+  "verdict": "REVIEW REQUIRED",
+  "page_count": 1,
+  "visible_text_box_count": 26,
+  "text_trace_count": 26,
+  "stroke_path_count": 235,
+  "filled_region_count": 230,
+  "image_region_count": 0,
+  "summary": {
+    "fail": 0,
+    "warn": 1,
+    "contained_fill_overlays": 6,
+    "contained_image_overlays": 0
+  },
+  "thresholds": {
+    "text_inset_pt": 0.6,
+    "min_overlap_ratio": 0.05,
+    "clipping_tolerance_pt": 0.5
+  },
+  "findings": [
+    {
+      "severity": "WARN",
+      "kind": "text-fill-edge",
+      "page": 1,
+      "message": "Text partially overlaps the edge of 1 filled region(s)",
+      "text": "Feature-194",
+      "text_bbox": [
+        31.5546875,
+        65.91058349609375,
+        69.16468048095703,
+        72.41058349609375
+      ],
+      "other_text": null,
+      "other_bbox": [
+        67.33599853515625,
+        63.362998962402344,
+        69.78500366210938,
+        66.625
+      ],
+      "object_count": 1,
+      "object_indexes": [
+        198
+      ]
+    }
+  ],
+  "adapter": {
+    "name": "character-baseline-run-oriented-v2",
+    "upstream_module": "audit_figure_collisions.py",
+    "scope": "Text-run extraction and oriented glyph-quad comparisons; collision thresholds are unchanged. Fill/image-edge and clipping checks remain upstream.",
+    "extraction_diagnostics": [
+      {
+        "page": 1,
+        "upstream_visible_text_box_count": 16,
+        "raw_text_trace_count": 27,
+        "adapted_visible_text_run_count": 26,
+        "adapted_text_trace_count": 26,
+        "rotated_text_run_count": 0,
+        "baseline_splits": 5,
+        "gap_splits": 4,
+        "backtrack_splits": 0
+      }
+    ],
+    "oriented_geometry_diagnostics": [
+      {
+        "page": 1,
+        "rotated_pair_comparisons": 0,
+        "rotated_text_collisions": 0
+      }
+    ],
+    "upstream_verdict": "FIX BEFORE DELIVERY",
+    "upstream_summary": {
+      "fail": 11,
+      "warn": 4,
+      "contained_fill_overlays": 3,
+      "contained_image_overlays": 0
+    }
+  },
+  "upstream_report": {
+    "pdf": "./07_figures/variants/volcano_hr.pdf",
+    "auditable": true,
+    "verdict": "FIX BEFORE DELIVERY",
+    "page_count": 1,
+    "visible_text_box_count": 16,
+    "text_trace_count": 17,
+    "stroke_path_count": 235,
+    "filled_region_count": 230,
+    "image_region_count": 0,
+    "summary": {
+      "fail": 11,
+      "warn": 4,
+      "contained_fill_overlays": 3,
+      "contained_image_overlays": 0
+    },
+    "thresholds": {
+      "text_inset_pt": 0.6,
+      "min_overlap_ratio": 0.05,
+      "clipping_tolerance_pt": 0.5
+    },
+    "findings": [
+      {
+        "severity": "FAIL",
+        "kind": "text-stroke",
+        "page": 1,
+        "message": "Text is crossed by 7 stroked path(s)",
+        "text": "Feature-067",
+        "text_bbox": [
+          31.5546875,
+          32.10198974609375,
+          293.4304504394531,
+          74.18011474609375
+        ],
+        "other_text": null,
+        "other_bbox": [
+          39.71099853515625,
+          29.652000427246094,
+          286.5039978027344,
+          193.79299926757812
+        ],
+        "object_count": 7,
+        "object_indexes": [
+          4,
+          71,
+          107,
+          198,
+          211,
+          225,
+          226
+        ]
+      },
+      {
+        "severity": "FAIL",
+        "kind": "text-stroke",
+        "page": 1,
+        "message": "Text is crossed by 1 stroked path(s)",
+        "text": "Feature-194",
+        "text_bbox": [
+          31.5546875,
+          65.29914093017578,
+          69.16368865966797,
+          72.55313873291016
+        ],
+        "other_text": null,
+        "other_bbox": [
+          67.33599853515625,
+          63.362998962402344,
+          69.78500366210938,
+          66.625
+        ],
+        "object_count": 1,
+        "object_indexes": [
+          198
+        ]
+      },
+      {
+        "severity": "FAIL",
+        "kind": "text-stroke",
+        "page": 1,
+        "message": "Text is crossed by 1 stroked path(s)",
+        "text": "Abovereference",
+        "text_bbox": [
+          80.125,
+          9.87152099609375,
+          163.0985565185547,
+          16.37152099609375
+        ],
+        "other_text": null,
+        "other_bbox": [
+          136.64100646972656,
+          11.125,
+          139.08599853515625,
+          14.38700008392334
+        ],
+        "object_count": 1,
+        "object_indexes": [
+          239
+        ]
+      },
+      {
+        "severity": "FAIL",
+        "kind": "text-stroke",
+        "page": 1,
+        "message": "Text is crossed by 1 stroked path(s)",
+        "text": "Belowreference",
+        "text_bbox": [
+          165.39846801757812,
+          9.87152099609375,
+          227.39654541015625,
+          16.37152099609375
+        ],
+        "other_text": null,
+        "other_bbox": [
+          201.11700439453125,
+          11.125,
+          203.5659942626953,
+          14.38700008392334
+        ],
+        "object_count": 1,
+        "object_indexes": [
+          241
+        ]
+      },
+      {
+        "severity": "FAIL",
+        "kind": "text-text",
+        "page": 1,
+        "message": "Text boxes overlap by 100.0% of the smaller box",
+        "text": "2",
+        "text_bbox": [
+          20.48828125,
+          36.73870849609375,
+          24.103271484375,
+          150.50042724609375
+        ],
+        "other_text": "4",
+        "other_bbox": [
+          20.48828125,
+          89.75617218017578,
+          24.10228157043457,
+          97.01016998291016
+        ],
+        "object_count": 1,
+        "object_indexes": []
+      },
+      {
+        "severity": "FAIL",
+        "kind": "text-text",
+        "page": 1,
+        "message": "Text boxes overlap by 91.6% of the smaller box",
+        "text": "2",
+        "text_bbox": [
+          20.48828125,
+          36.73870849609375,
+          24.103271484375,
+          150.50042724609375
+        ],
+        "other_text": "6",
+        "other_bbox": [
+          20.48828125,
+          36.12726593017578,
+          24.10228157043457,
+          43.381263732910156
+        ],
+        "object_count": 1,
+        "object_indexes": []
+      },
+      {
+        "severity": "FAIL",
+        "kind": "text-text",
+        "page": 1,
+        "message": "Text boxes overlap by 100.0% of the smaller box",
+        "text": "Feature-067",
+        "text_bbox": [
+          31.5546875,
+          32.10198974609375,
+          293.4304504394531,
+          74.18011474609375
+        ],
+        "other_text": "Feature-103",
+        "other_bbox": [
+          255.8203125,
+          44.70148468017578,
+          293.4294738769531,
+          51.955482482910156
+        ],
+        "object_count": 1,
+        "object_indexes": []
+      },
+      {
+        "severity": "FAIL",
+        "kind": "text-text",
+        "page": 1,
+        "message": "Text boxes overlap by 100.0% of the smaller box",
+        "text": "Feature-067",
+        "text_bbox": [
+          31.5546875,
+          32.10198974609375,
+          293.4304504394531,
+          74.18011474609375
+        ],
+        "other_text": "Feature-194",
+        "other_bbox": [
+          31.5546875,
+          65.29914093017578,
+          69.16368865966797,
+          72.55313873291016
+        ],
+        "object_count": 1,
+        "object_indexes": []
+      },
+      {
+        "severity": "FAIL",
+        "kind": "text-text",
+        "page": 1,
+        "message": "Text boxes overlap by 98.0% of the smaller box",
+        "text": "Feature-067",
+        "text_bbox": [
+          31.5546875,
+          32.10198974609375,
+          293.4304504394531,
+          74.18011474609375
+        ],
+        "other_text": "Feature-207",
+        "other_bbox": [
+          228.890625,
+          67.06867218017578,
+          266.49969482421875,
+          74.32266998291016
+        ],
+        "object_count": 1,
+        "object_indexes": []
+      },
+      {
+        "severity": "FAIL",
+        "kind": "text-text",
+        "page": 1,
+        "message": "Text boxes overlap by 89.6% of the smaller box",
+        "text": "0.3",
+        "text_bbox": [
+          86.9453125,
+          197.63714599609375,
+          240.041259765625,
+          204.13714599609375
+        ],
+        "other_text": "1.0",
+        "other_bbox": [
+          161.96875,
+          197.02569580078125,
+          171.58226013183594,
+          204.2797088623047
+        ],
+        "object_count": 1,
+        "object_indexes": []
+      },
+      {
+        "severity": "FAIL",
+        "kind": "text-text",
+        "page": 1,
+        "message": "Text boxes overlap by 89.6% of the smaller box",
+        "text": "0.3",
+        "text_bbox": [
+          86.9453125,
+          197.63714599609375,
+          240.041259765625,
+          204.13714599609375
+        ],
+        "other_text": "3.0",
+        "other_bbox": [
+          230.4267578125,
+          197.02569580078125,
+          240.04026794433594,
+          204.2797088623047
+        ],
+        "object_count": 1,
+        "object_indexes": []
+      },
+      {
+        "severity": "WARN",
+        "kind": "text-fill-edge",
+        "page": 1,
+        "message": "Text partially overlaps the edge of 5 filled region(s)",
+        "text": "Feature-067",
+        "text_bbox": [
+          31.5546875,
+          32.10198974609375,
+          293.4304504394531,
+          74.18011474609375
+        ],
+        "other_text": null,
+        "other_bbox": [
+          39.71099853515625,
+          35.47999954223633,
+          286.5039978027344,
+          76.74199676513672
+        ],
+        "object_count": 5,
+        "object_indexes": [
+          71,
+          107,
+          163,
+          198,
+          211
+        ]
+      },
+      {
+        "severity": "WARN",
+        "kind": "text-fill-edge",
+        "page": 1,
+        "message": "Text partially overlaps the edge of 1 filled region(s)",
+        "text": "Feature-194",
+        "text_bbox": [
+          31.5546875,
+          65.29914093017578,
+          69.16368865966797,
+          72.55313873291016
+        ],
+        "other_text": null,
+        "other_bbox": [
+          67.33599853515625,
+          63.362998962402344,
+          69.78500366210938,
+          66.625
+        ],
+        "object_count": 1,
+        "object_indexes": [
+          198
+        ]
+      },
+      {
+        "severity": "WARN",
+        "kind": "text-fill-edge",
+        "page": 1,
+        "message": "Text partially overlaps the edge of 2 filled region(s)",
+        "text": "Abovereference",
+        "text_bbox": [
+          80.125,
+          9.87152099609375,
+          163.0985565185547,
+          16.37152099609375
+        ],
+        "other_text": null,
+        "other_bbox": [
+          133.61300659179688,
+          8.503999710083008,
+          142.11700439453125,
+          17.007999420166016
+        ],
+        "object_count": 2,
+        "object_indexes": [
+          238000,
+          239
+        ]
+      },
+      {
+        "severity": "WARN",
+        "kind": "text-fill-edge",
+        "page": 1,
+        "message": "Text partially overlaps the edge of 2 filled region(s)",
+        "text": "Belowreference",
+        "text_bbox": [
+          165.39846801757812,
+          9.87152099609375,
+          227.39654541015625,
+          16.37152099609375
+        ],
+        "other_text": null,
+        "other_bbox": [
+          198.08999633789062,
+          8.503999710083008,
+          206.593994140625,
+          17.007999420166016
+        ],
+        "object_count": 2,
+        "object_indexes": [
+          240000,
+          241
+        ]
+      }
+    ]
+  },
+  "difference_report": {
+    "pdf": "./07_figures/variants/volcano_hr.pdf",
+    "upstream_verdict": "FIX BEFORE DELIVERY",
+    "adapted_verdict": "REVIEW REQUIRED",
+    "upstream_summary": {
+      "fail": 11,
+      "warn": 4,
+      "contained_fill_overlays": 3,
+      "contained_image_overlays": 0
+    },
+    "adapted_summary": {
+      "fail": 0,
+      "warn": 1,
+      "contained_fill_overlays": 6,
+      "contained_image_overlays": 0
+    },
+    "thresholds_unchanged": true,
+    "upstream_only_findings": [
+      {
+        "severity": "FAIL",
+        "kind": "text-stroke",
+        "page": 1,
+        "message": "Text is crossed by 7 stroked path(s)",
+        "text": "Feature-067",
+        "text_bbox": [
+          31.5546875,
+          32.10198974609375,
+          293.4304504394531,
+          74.18011474609375
+        ],
+        "other_text": null,
+        "other_bbox": [
+          39.71099853515625,
+          29.652000427246094,
+          286.5039978027344,
+          193.79299926757812
+        ],
+        "object_count": 7,
+        "object_indexes": [
+          4,
+          71,
+          107,
+          198,
+          211,
+          225,
+          226
+        ]
+      },
+      {
+        "severity": "FAIL",
+        "kind": "text-stroke",
+        "page": 1,
+        "message": "Text is crossed by 1 stroked path(s)",
+        "text": "Feature-194",
+        "text_bbox": [
+          31.5546875,
+          65.29914093017578,
+          69.16368865966797,
+          72.55313873291016
+        ],
+        "other_text": null,
+        "other_bbox": [
+          67.33599853515625,
+          63.362998962402344,
+          69.78500366210938,
+          66.625
+        ],
+        "object_count": 1,
+        "object_indexes": [
+          198
+        ]
+      },
+      {
+        "severity": "FAIL",
+        "kind": "text-stroke",
+        "page": 1,
+        "message": "Text is crossed by 1 stroked path(s)",
+        "text": "Abovereference",
+        "text_bbox": [
+          80.125,
+          9.87152099609375,
+          163.0985565185547,
+          16.37152099609375
+        ],
+        "other_text": null,
+        "other_bbox": [
+          136.64100646972656,
+          11.125,
+          139.08599853515625,
+          14.38700008392334
+        ],
+        "object_count": 1,
+        "object_indexes": [
+          239
+        ]
+      },
+      {
+        "severity": "FAIL",
+        "kind": "text-stroke",
+        "page": 1,
+        "message": "Text is crossed by 1 stroked path(s)",
+        "text": "Belowreference",
+        "text_bbox": [
+          165.39846801757812,
+          9.87152099609375,
+          227.39654541015625,
+          16.37152099609375
+        ],
+        "other_text": null,
+        "other_bbox": [
+          201.11700439453125,
+          11.125,
+          203.5659942626953,
+          14.38700008392334
+        ],
+        "object_count": 1,
+        "object_indexes": [
+          241
+        ]
+      },
+      {
+        "severity": "FAIL",
+        "kind": "text-text",
+        "page": 1,
+        "message": "Text boxes overlap by 100.0% of the smaller box",
+        "text": "2",
+        "text_bbox": [
+          20.48828125,
+          36.73870849609375,
+          24.103271484375,
+          150.50042724609375
+        ],
+        "other_text": "4",
+        "other_bbox": [
+          20.48828125,
+          89.75617218017578,
+          24.10228157043457,
+          97.01016998291016
+        ],
+        "object_count": 1,
+        "object_indexes": []
+      },
+      {
+        "severity": "FAIL",
+        "kind": "text-text",
+        "page": 1,
+        "message": "Text boxes overlap by 91.6% of the smaller box",
+        "text": "2",
+        "text_bbox": [
+          20.48828125,
+          36.73870849609375,
+          24.103271484375,
+          150.50042724609375
+        ],
+        "other_text": "6",
+        "other_bbox": [
+          20.48828125,
+          36.12726593017578,
+          24.10228157043457,
+          43.381263732910156
+        ],
+        "object_count": 1,
+        "object_indexes": []
+      },
+      {
+        "severity": "FAIL",
+        "kind": "text-text",
+        "page": 1,
+        "message": "Text boxes overlap by 100.0% of the smaller box",
+        "text": "Feature-067",
+        "text_bbox": [
+          31.5546875,
+          32.10198974609375,
+          293.4304504394531,
+          74.18011474609375
+        ],
+        "other_text": "Feature-103",
+        "other_bbox": [
+          255.8203125,
+          44.70148468017578,
+          293.4294738769531,
+          51.955482482910156
+        ],
+        "object_count": 1,
+        "object_indexes": []
+      },
+      {
+        "severity": "FAIL",
+        "kind": "text-text",
+        "page": 1,
+        "message": "Text boxes overlap by 100.0% of the smaller box",
+        "text": "Feature-067",
+        "text_bbox": [
+          31.5546875,
+          32.10198974609375,
+          293.4304504394531,
+          74.18011474609375
+        ],
+        "other_text": "Feature-194",
+        "other_bbox": [
+          31.5546875,
+          65.29914093017578,
+          69.16368865966797,
+          72.55313873291016
+        ],
+        "object_count": 1,
+        "object_indexes": []
+      },
+      {
+        "severity": "FAIL",
+        "kind": "text-text",
+        "page": 1,
+        "message": "Text boxes overlap by 98.0% of the smaller box",
+        "text": "Feature-067",
+        "text_bbox": [
+          31.5546875,
+          32.10198974609375,
+          293.4304504394531,
+          74.18011474609375
+        ],
+        "other_text": "Feature-207",
+        "other_bbox": [
+          228.890625,
+          67.06867218017578,
+          266.49969482421875,
+          74.32266998291016
+        ],
+        "object_count": 1,
+        "object_indexes": []
+      },
+      {
+        "severity": "FAIL",
+        "kind": "text-text",
+        "page": 1,
+        "message": "Text boxes overlap by 89.6% of the smaller box",
+        "text": "0.3",
+        "text_bbox": [
+          86.9453125,
+          197.63714599609375,
+          240.041259765625,
+          204.13714599609375
+        ],
+        "other_text": "1.0",
+        "other_bbox": [
+          161.96875,
+          197.02569580078125,
+          171.58226013183594,
+          204.2797088623047
+        ],
+        "object_count": 1,
+        "object_indexes": []
+      },
+      {
+        "severity": "FAIL",
+        "kind": "text-text",
+        "page": 1,
+        "message": "Text boxes overlap by 89.6% of the smaller box",
+        "text": "0.3",
+        "text_bbox": [
+          86.9453125,
+          197.63714599609375,
+          240.041259765625,
+          204.13714599609375
+        ],
+        "other_text": "3.0",
+        "other_bbox": [
+          230.4267578125,
+          197.02569580078125,
+          240.04026794433594,
+          204.2797088623047
+        ],
+        "object_count": 1,
+        "object_indexes": []
+      },
+      {
+        "severity": "WARN",
+        "kind": "text-fill-edge",
+        "page": 1,
+        "message": "Text partially overlaps the edge of 5 filled region(s)",
+        "text": "Feature-067",
+        "text_bbox": [
+          31.5546875,
+          32.10198974609375,
+          293.4304504394531,
+          74.18011474609375
+        ],
+        "other_text": null,
+        "other_bbox": [
+          39.71099853515625,
+          35.47999954223633,
+          286.5039978027344,
+          76.74199676513672
+        ],
+        "object_count": 5,
+        "object_indexes": [
+          71,
+          107,
+          163,
+          198,
+          211
+        ]
+      },
+      {
+        "severity": "WARN",
+        "kind": "text-fill-edge",
+        "page": 1,
+        "message": "Text partially overlaps the edge of 1 filled region(s)",
+        "text": "Feature-194",
+        "text_bbox": [
+          31.5546875,
+          65.29914093017578,
+          69.16368865966797,
+          72.55313873291016
+        ],
+        "other_text": null,
+        "other_bbox": [
+          67.33599853515625,
+          63.362998962402344,
+          69.78500366210938,
+          66.625
+        ],
+        "object_count": 1,
+        "object_indexes": [
+          198
+        ]
+      },
+      {
+        "severity": "WARN",
+        "kind": "text-fill-edge",
+        "page": 1,
+        "message": "Text partially overlaps the edge of 2 filled region(s)",
+        "text": "Abovereference",
+        "text_bbox": [
+          80.125,
+          9.87152099609375,
+          163.0985565185547,
+          16.37152099609375
+        ],
+        "other_text": null,
+        "other_bbox": [
+          133.61300659179688,
+          8.503999710083008,
+          142.11700439453125,
+          17.007999420166016
+        ],
+        "object_count": 2,
+        "object_indexes": [
+          238000,
+          239
+        ]
+      },
+      {
+        "severity": "WARN",
+        "kind": "text-fill-edge",
+        "page": 1,
+        "message": "Text partially overlaps the edge of 2 filled region(s)",
+        "text": "Belowreference",
+        "text_bbox": [
+          165.39846801757812,
+          9.87152099609375,
+          227.39654541015625,
+          16.37152099609375
+        ],
+        "other_text": null,
+        "other_bbox": [
+          198.08999633789062,
+          8.503999710083008,
+          206.593994140625,
+          17.007999420166016
+        ],
+        "object_count": 2,
+        "object_indexes": [
+          240000,
+          241
+        ]
+      }
+    ],
+    "adapted_only_findings": [
+      {
+        "severity": "WARN",
+        "kind": "text-fill-edge",
+        "page": 1,
+        "message": "Text partially overlaps the edge of 1 filled region(s)",
+        "text": "Feature-194",
+        "text_bbox": [
+          31.5546875,
+          65.91058349609375,
+          69.16468048095703,
+          72.41058349609375
+        ],
+        "other_text": null,
+        "other_bbox": [
+          67.33599853515625,
+          63.362998962402344,
+          69.78500366210938,
+          66.625
+        ],
+        "object_count": 1,
+        "object_indexes": [
+          198
+        ]
+      }
+    ],
+    "interpretation": "Text extraction and rotated-text geometry are refined. A finding absent after refinement is not automatically proven false; final-size visual review remains required."
+  }
+}

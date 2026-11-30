@@ -1,0 +1,112 @@
+{
+  "data_kind": "synthetic",
+  "seed": 20261128,
+  "scope": "Template gallery composition; panels do not constitute a study evidence chain",
+  "created_at": "2026-11-28T14:45:00.720648+08:00",
+  "type": "composition",
+  "n_rows": null,
+  "n_independent": null,
+  "n_independent_note": "Not inferred from row count. See the supplied unit definition.",
+  "source_file": null,
+  "source_sha256": null,
+  "options": {
+    "effect_type": "HR",
+    "x_scale": "log10",
+    "null": 1,
+    "interval_definition": "Synthetic illustrative 95% interval; no model was fitted",
+    "x_label": "Hazard ratio",
+    "demo": true
+  },
+  "column_mapping": {},
+  "python": "3.11.12",
+  "style_family": null,
+  "transformations": {
+    "rows_removed": 0,
+    "sorting": "none",
+    "statistical_tests": "none",
+    "model_fitting": "none"
+  },
+  "panels": [
+    {
+      "type": "forest",
+      "source_file": "forest.csv",
+      "source_sha256": "d41feae82b37e2a4a90e1e9d6b272b663130fd142d1cb467abcf3805ca6430e9",
+      "n_rows": 6,
+      "options": {
+        "effect_type": "HR",
+        "x_scale": "log10",
+        "null": 1,
+        "interval_definition": "Synthetic illustrative 95% interval; no model was fitted",
+        "x_label": "Hazard ratio",
+        "demo": true
+      }
+    },
+    {
+      "type": "scatter",
+      "source_file": "scatter.csv",
+      "source_sha256": "8939de843c1d00bee1ee20c13783dc1ddad22c353b4ba2dae9a9924c8d7c2745",
+      "n_rows": 160,
+      "options": {
+        "x_label": "Measurement A (a.u.)",
+        "y_label": "Measurement B (a.u.)",
+        "demo": true
+      }
+    },
+    {
+      "type": "trajectory",
+      "source_file": "trajectory.csv",
+      "source_sha256": "3a31cd471596ea4d4e092da1bb74cac96041570e1f5cfc5744fe1dce79148ef7",
+      "n_rows": 62,
+      "options": {
+        "interval_definition": "Synthetic illustrative band, not estimated from observations",
+        "x_label": "Measurement axis (a.u.)",
+        "y_label": "Precomputed estimate",
+        "demo": true
+      }
+    },
+    {
+      "type": "lollipop",
+      "source_file": "lollipop.csv",
+      "source_sha256": "b400e67edcb638ddc2276a2642a99a8427dc476e5bd67dd4acb36b618248d533",
+      "n_rows": 6,
+      "options": {
+        "x_label": "Supplied score (a.u.)",
+        "demo": true
+      }
+    }
+  ],
+  "panel_source_files": [
+    "composition.sources/panel-01.csv",
+    "composition.sources/panel-02.csv",
+    "composition.sources/panel-03.csv",
+    "composition.sources/panel-04.csv"
+  ],
+  "backend": "r",
+  "profile": "main",
+  "dimensions_mm": [
+    183,
+    158
+  ],
+  "R": "R version 4.4.3 (2025-02-28)",
+  "ggplot2": "4.0.0",
+  "style_version": "1.0.0",
+  "font": "Arial",
+  "note": "Engineering rendering, not numerical replication or journal compliance",
+  "qa": {
+    "status": "REVIEW_REQUIRED",
+    "text_exit_code": 0,
+    "collision_exit_code": 0,
+    "text_status": "PASS",
+    "collision_status": "REVIEW REQUIRED",
+    "alignment_report": "composition.alignment.json",
+    "scope": "Geometry and glyph preflight. Visual/scientific review remains necessary.",
+    "human_review": "reviewed_final_pdf_no_blocking_visual_issue",
+    "visual_review_scope": "Actual final PDF raster previews; all 27 reviewed in contact sheets, with detailed reviews of composite, heatmap, volcano and style variants.",
+    "visual_review_date": "2026-11-28",
+    "remaining_warning_kinds": [
+      "text-fill-edge"
+    ],
+    "visual_notes": "Automatic WARN remains. Legend text/background and colour-bar image-edge bounds show no visible occlusion; volcano label is close to its point but readable, with no stroked-path FAIL. New data/layout requires fresh review.",
+    "reviewed_pdf_sha256": "2930808cc3e0944538a541db05ce346392f8f47580fa797b21fe89a927762ccb"
+  }
+}

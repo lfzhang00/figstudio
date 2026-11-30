@@ -1,0 +1,274 @@
+{
+  "pdf": "./07_figures/main/lollipop.pdf",
+  "upstream_verdict": "FIX BEFORE DELIVERY",
+  "adapted_verdict": "REVIEW REQUIRED",
+  "upstream_summary": {
+    "fail": 9,
+    "warn": 1,
+    "contained_fill_overlays": 1,
+    "contained_image_overlays": 0
+  },
+  "adapted_summary": {
+    "fail": 0,
+    "warn": 1,
+    "contained_fill_overlays": 3,
+    "contained_image_overlays": 0
+  },
+  "thresholds_unchanged": true,
+  "upstream_only_findings": [
+    {
+      "severity": "FAIL",
+      "kind": "text-stroke",
+      "page": 1,
+      "message": "Text is crossed by 2 stroked path(s)",
+      "text": "CategoryB",
+      "text_bbox": [
+        138.86109924316406,
+        9.87152099609375,
+        192.64205932617188,
+        16.37152099609375
+      ],
+      "other_text": null,
+      "other_bbox": [
+        147.20700073242188,
+        10.03499984741211,
+        154.01199340820312,
+        15.47700023651123
+      ],
+      "object_count": 2,
+      "object_indexes": [
+        32,
+        33
+      ]
+    },
+    {
+      "severity": "FAIL",
+      "kind": "text-text",
+      "page": 1,
+      "message": "Text boxes overlap by 100.0% of the smaller box",
+      "text": "Program2",
+      "text_bbox": [
+        8.50390625,
+        40.71527099609375,
+        39.1133918762207,
+        70.46136474609375
+      ],
+      "other_text": "Program1",
+      "other_bbox": [
+        35.4984016418457,
+        40.71527099609375,
+        39.1133918762207,
+        47.21527099609375
+      ],
+      "object_count": 1,
+      "object_indexes": []
+    },
+    {
+      "severity": "FAIL",
+      "kind": "text-text",
+      "page": 1,
+      "message": "Text boxes overlap by 21.9% of the smaller box",
+      "text": "Program3",
+      "text_bbox": [
+        8.50390625,
+        63.96136474609375,
+        39.1133918762207,
+        93.71136474609375
+      ],
+      "other_text": "Program2",
+      "other_bbox": [
+        8.50390625,
+        40.71527099609375,
+        39.1133918762207,
+        70.46136474609375
+      ],
+      "object_count": 1,
+      "object_indexes": []
+    },
+    {
+      "severity": "FAIL",
+      "kind": "text-text",
+      "page": 1,
+      "message": "Text boxes overlap by 21.8% of the smaller box",
+      "text": "Program4",
+      "text_bbox": [
+        8.50390625,
+        87.21136474609375,
+        39.1133918762207,
+        116.96136474609375
+      ],
+      "other_text": "Program3",
+      "other_bbox": [
+        8.50390625,
+        63.96136474609375,
+        39.1133918762207,
+        93.71136474609375
+      ],
+      "object_count": 1,
+      "object_indexes": []
+    },
+    {
+      "severity": "FAIL",
+      "kind": "text-text",
+      "page": 1,
+      "message": "Text boxes overlap by 21.8% of the smaller box",
+      "text": "Program5",
+      "text_bbox": [
+        8.50390625,
+        110.46136474609375,
+        39.1133918762207,
+        140.21136474609375
+      ],
+      "other_text": "Program4",
+      "other_bbox": [
+        8.50390625,
+        87.21136474609375,
+        39.1133918762207,
+        116.96136474609375
+      ],
+      "object_count": 1,
+      "object_indexes": []
+    },
+    {
+      "severity": "FAIL",
+      "kind": "text-text",
+      "page": 1,
+      "message": "Text boxes overlap by 21.9% of the smaller box",
+      "text": "Program6",
+      "text_bbox": [
+        8.50390625,
+        133.71136474609375,
+        39.1133918762207,
+        163.45745849609375
+      ],
+      "other_text": "Program5",
+      "other_bbox": [
+        8.50390625,
+        110.46136474609375,
+        39.1133918762207,
+        140.21136474609375
+      ],
+      "object_count": 1,
+      "object_indexes": []
+    },
+    {
+      "severity": "FAIL",
+      "kind": "text-text",
+      "page": 1,
+      "message": "Text boxes overlap by 89.6% of the smaller box",
+      "text": "0.00",
+      "text_bbox": [
+        45.94921875,
+        177.63714599609375,
+        205.0863494873047,
+        184.13714599609375
+      ],
+      "other_text": "0.25",
+      "other_bbox": [
+        94.45220947265625,
+        177.02569580078125,
+        108.0697021484375,
+        184.2797088623047
+      ],
+      "object_count": 1,
+      "object_indexes": []
+    },
+    {
+      "severity": "FAIL",
+      "kind": "text-text",
+      "page": 1,
+      "message": "Text boxes overlap by 89.6% of the smaller box",
+      "text": "0.00",
+      "text_bbox": [
+        45.94921875,
+        177.63714599609375,
+        205.0863494873047,
+        184.13714599609375
+      ],
+      "other_text": "0.50",
+      "other_bbox": [
+        142.96484375,
+        177.02569580078125,
+        156.5758514404297,
+        184.2797088623047
+      ],
+      "object_count": 1,
+      "object_indexes": []
+    },
+    {
+      "severity": "FAIL",
+      "kind": "text-text",
+      "page": 1,
+      "message": "Text boxes overlap by 89.6% of the smaller box",
+      "text": "0.00",
+      "text_bbox": [
+        45.94921875,
+        177.63714599609375,
+        205.0863494873047,
+        184.13714599609375
+      ],
+      "other_text": "0.75",
+      "other_bbox": [
+        191.4678497314453,
+        177.02569580078125,
+        205.08535766601562,
+        184.2797088623047
+      ],
+      "object_count": 1,
+      "object_indexes": []
+    },
+    {
+      "severity": "WARN",
+      "kind": "text-fill-edge",
+      "page": 1,
+      "message": "Text partially overlaps the edge of 3 filled region(s)",
+      "text": "CategoryB",
+      "text_bbox": [
+        138.86109924316406,
+        9.87152099609375,
+        192.64205932617188,
+        16.37152099609375
+      ],
+      "other_text": null,
+      "other_bbox": [
+        97.87899780273438,
+        8.503999710083008,
+        192.34799194335938,
+        22.67599868774414
+      ],
+      "object_count": 3,
+      "object_indexes": [
+        27000,
+        31000,
+        33
+      ]
+    }
+  ],
+  "adapted_only_findings": [
+    {
+      "severity": "WARN",
+      "kind": "text-fill-edge",
+      "page": 1,
+      "message": "Text partially overlaps the edge of 1 filled region(s)",
+      "text": "B",
+      "text_bbox": [
+        188.30661010742188,
+        9.87152099609375,
+        192.64205932617188,
+        16.37152099609375
+      ],
+      "other_text": null,
+      "other_bbox": [
+        97.87899780273438,
+        8.503999710083008,
+        192.34799194335938,
+        22.67599868774414
+      ],
+      "object_count": 1,
+      "object_indexes": [
+        27000
+      ]
+    }
+  ],
+  "interpretation": "Text extraction and rotated-text geometry are refined. A finding absent after refinement is not automatically proven false; final-size visual review remains required."
+}

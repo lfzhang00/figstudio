@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "backend": "r-patchwork",
+  "figure": {
+    "width_pt": 518.740157480315,
+    "height_pt": 447.874015748032
+  },
+  "panels": [
+    {
+      "id": "a",
+      "bbox_pt": [66.553054000255, 261.870686696541, 254.830708661417, 405.51434090664],
+      "viewport": "ROOT::layout::panel-1.11-9-11-9",
+      "grid_id": "ROOT::layout",
+      "row_start": 10,
+      "row_stop": 11,
+      "col_start": 8,
+      "col_stop": 9
+    },
+    {
+      "id": "b",
+      "bbox_pt": [318.383762661672, 261.870686696541, 506.661417322835, 405.51434090664],
+      "viewport": "ROOT::layout::panel-2.11-24-11-24",
+      "grid_id": "ROOT::layout",
+      "row_start": 10,
+      "row_stop": 11,
+      "col_start": 23,
+      "col_stop": 24
+    },
+    {
+      "id": "c",
+      "bbox_pt": [66.553054000255, 44.039978035124, 254.830708661417, 187.683632245222],
+      "viewport": "ROOT::layout::panel-3.29-9-29-9",
+      "grid_id": "ROOT::layout",
+      "row_start": 28,
+      "row_stop": 29,
+      "col_start": 8,
+      "col_stop": 9
+    },
+    {
+      "id": "d",
+      "bbox_pt": [318.383762661672, 44.039978035124, 506.661417322835, 187.683632245222],
+      "viewport": "ROOT::layout::panel-4.29-24-29-24",
+      "grid_id": "ROOT::layout",
+      "row_start": 28,
+      "row_stop": 29,
+      "col_start": 23,
+      "col_stop": 24
+    }
+  ],
+  "exemptions": [],
+  "measurement": {
+    "adapter": "cairo-rendered-viewport-v1",
+    "font_family": "Arial",
+    "units": "PDF physical points (inches times 72)",
+    "method": "deviceLoc on each forced rendered panel viewport; no conversion of unresolved null units",
+    "panel_labels": "Panel-label ink anchors require separate visual review; not inferred from the panel rectangle",
+    "nested_layout": "Within-grid comparisons inferred from true gtable cells; cross-grid comparisons require explicit row_groups/column_groups"
+  }
+}

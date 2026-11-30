@@ -1,0 +1,5 @@
+label,estimate,lower,upper,group
+A,0.6,0.48,0.72,Category A
+B,0.8,0.68,0.92,Category A
+C,0.5,0.38,0.62,Category B
+D,0.95,0.83,1.0699999999999998,Category B

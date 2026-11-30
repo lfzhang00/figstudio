@@ -1,0 +1,111 @@
+{
+  "data_kind": "synthetic",
+  "seed": 20261128,
+  "scope": "Synthetic plotting demonstration; not study results",
+  "created_at": "2026-11-28T14:44:59.206396+08:00",
+  "type": "network",
+  "n_rows": 10,
+  "n_independent": null,
+  "n_independent_note": "Not inferred from row count. See the supplied unit definition.",
+  "source_file": "network.csv",
+  "source_sha256": "2b0caf893b750f312fa89555dea34175f3b5a7346e1479d6743f0761870f811c",
+  "options": {
+    "nodes": "./05_data/examples/nodes.csv",
+    "directed": false,
+    "coordinate_semantics": "Synthetic circle layout, not brain coordinates",
+    "demo": true,
+    "nodes_sha256": "1a446c748632c4ab5cb1add1b91d0949df9970e936498fc8a7529f219d8094c9",
+    "node_records": [
+      {
+        "id": "N1",
+        "label": "Node 1",
+        "x": 1.0,
+        "y": 0.0,
+        "group": "Module A"
+      },
+      {
+        "id": "N2",
+        "label": "Node 2",
+        "x": 0.7071067811865476,
+        "y": 0.7071067811865475,
+        "group": "Module A"
+      },
+      {
+        "id": "N3",
+        "label": "Node 3",
+        "x": 6.123233995736766e-17,
+        "y": 1.0,
+        "group": "Module A"
+      },
+      {
+        "id": "N4",
+        "label": "Node 4",
+        "x": -0.7071067811865475,
+        "y": 0.7071067811865476,
+        "group": "Module A"
+      },
+      {
+        "id": "N5",
+        "label": "Node 5",
+        "x": -1.0,
+        "y": 1.2246467991473532e-16,
+        "group": "Module B"
+      },
+      {
+        "id": "N6",
+        "label": "Node 6",
+        "x": -0.7071067811865477,
+        "y": -0.7071067811865475,
+        "group": "Module B"
+      },
+      {
+        "id": "N7",
+        "label": "Node 7",
+        "x": -1.8369701987210297e-16,
+        "y": -1.0,
+        "group": "Module B"
+      },
+      {
+        "id": "N8",
+        "label": "Node 8",
+        "x": 0.7071067811865474,
+        "y": -0.7071067811865477,
+        "group": "Module B"
+      }
+    ]
+  },
+  "column_mapping": {},
+  "python": "3.11.12",
+  "style_family": "atlas",
+  "transformations": {
+    "rows_removed": 0,
+    "sorting": "none",
+    "statistical_tests": "none",
+    "model_fitting": "none"
+  },
+  "backend": "python",
+  "matplotlib": "3.11.1",
+  "profile": "main",
+  "font": "Arial",
+  "style_version": "1.0.0",
+  "dimensions_mm": [
+    116.0,
+    100.0
+  ],
+  "edge_encoding": "Width = 0.3 + 1.3*abs(weight)/max(abs(weight)); zero edges dotted; sign colour, not causality",
+  "qa": {
+    "status": "PASS",
+    "text_exit_code": 0,
+    "collision_exit_code": 0,
+    "text_status": "PASS",
+    "collision_status": "PASS",
+    "alignment_report": "network.alignment.json",
+    "scope": "Geometry and glyph preflight. Visual/scientific review remains necessary.",
+    "human_review": "reviewed_final_pdf_no_blocking_visual_issue",
+    "visual_review_scope": "Actual final PDF raster previews; all 27 reviewed in contact sheets, with detailed reviews of composite, heatmap, volcano and style variants.",
+    "visual_review_date": "2026-11-28",
+    "remaining_warning_kinds": [],
+    "visual_notes": "Automatic WARN remains. Legend text/background and colour-bar image-edge bounds show no visible occlusion; volcano label is close to its point but readable, with no stroked-path FAIL. New data/layout requires fresh review.",
+    "reviewed_pdf_sha256": "74bad9fe4a1a2fd5648224f0f530a119f2f6cb511daeb851a610285d3feedfc1"
+  }
+}

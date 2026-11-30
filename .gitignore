@@ -1,0 +1,18 @@
+# Local configuration, secrets and machine-specific output
+.DS_Store
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.Rhistory
+.RData
+Rplots.pdf
+.env
+.env.*
+!.env.example
+09_docs/runtime.local.json
+09_docs/environment_check.json
+11_temp/**
+!11_temp/.gitkeep
+05_data/raw/**
+!05_data/raw/README.md
+10_resources/reference_images/

@@ -1,0 +1,7 @@
+label,estimate,lower,upper,group
+Outcome A,0.78,0.655,0.928,Model A
+Outcome B,0.91,0.764,1.083,Model B
+Outcome C,1.18,0.991,1.404,Model A
+Outcome D,1.04,0.874,1.238,Model B
+Outcome E,0.85,0.714,1.011,Model A
+Outcome F,1.32,1.109,1.571,Model B

@@ -1,0 +1,32 @@
+{
+  "profile": "supplementary",
+  "ncol": 3,
+  "guides": "collect",
+  "width_mm": 183,
+  "height_mm": 143,
+  "panels": [
+    {
+      "spec": "supplementary_outcome_01.json"
+    },
+    {
+      "spec": "supplementary_outcome_02.json"
+    },
+    {
+      "spec": "supplementary_outcome_03.json"
+    },
+    {
+      "spec": "supplementary_outcome_04.json"
+    },
+    {
+      "spec": "supplementary_outcome_05.json"
+    },
+    {
+      "spec": "supplementary_outcome_06.json"
+    }
+  ],
+  "metadata": {
+    "data_kind": "synthetic",
+    "seed": 20261128,
+    "scope": "Six synthetic outcomes; shared group semantics justify a collected legend"
+  }
+}

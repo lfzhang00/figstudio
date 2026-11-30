@@ -1,0 +1,189 @@
+{
+  "pdf": "./07_figures/supplementary/distribution.pdf",
+  "auditable": true,
+  "verdict": "PASS",
+  "page_count": 1,
+  "visible_text_box_count": 14,
+  "text_trace_count": 14,
+  "stroke_path_count": 75,
+  "filled_region_count": 65,
+  "image_region_count": 0,
+  "summary": {
+    "fail": 0,
+    "warn": 0,
+    "contained_fill_overlays": 0,
+    "contained_image_overlays": 0
+  },
+  "thresholds": {
+    "text_inset_pt": 0.6,
+    "min_overlap_ratio": 0.05,
+    "clipping_tolerance_pt": 0.5
+  },
+  "findings": [],
+  "adapter": {
+    "name": "character-baseline-run-oriented-v2",
+    "upstream_module": "audit_figure_collisions.py",
+    "scope": "Text-run extraction and oriented glyph-quad comparisons; collision thresholds are unchanged. Fill/image-edge and clipping checks remain upstream.",
+    "extraction_diagnostics": [
+      {
+        "page": 1,
+        "upstream_visible_text_box_count": 7,
+        "raw_text_trace_count": 18,
+        "adapted_visible_text_run_count": 14,
+        "adapted_text_trace_count": 14,
+        "rotated_text_run_count": 0,
+        "baseline_splits": 2,
+        "gap_splits": 1,
+        "backtrack_splits": 0
+      }
+    ],
+    "oriented_geometry_diagnostics": [
+      {
+        "page": 1,
+        "rotated_pair_comparisons": 0,
+        "rotated_text_collisions": 0
+      }
+    ],
+    "upstream_verdict": "FIX BEFORE DELIVERY",
+    "upstream_summary": {
+      "fail": 2,
+      "warn": 0,
+      "contained_fill_overlays": 0,
+      "contained_image_overlays": 0
+    }
+  },
+  "upstream_report": {
+    "pdf": "./07_figures/supplementary/distribution.pdf",
+    "auditable": true,
+    "verdict": "FIX BEFORE DELIVERY",
+    "page_count": 1,
+    "visible_text_box_count": 7,
+    "text_trace_count": 11,
+    "stroke_path_count": 75,
+    "filled_region_count": 65,
+    "image_region_count": 0,
+    "summary": {
+      "fail": 2,
+      "warn": 0,
+      "contained_fill_overlays": 0,
+      "contained_image_overlays": 0
+    },
+    "thresholds": {
+      "text_inset_pt": 0.6,
+      "min_overlap_ratio": 0.05,
+      "clipping_tolerance_pt": 0.5
+    },
+    "findings": [
+      {
+        "severity": "FAIL",
+        "kind": "text-text",
+        "page": 1,
+        "message": "Text boxes overlap by 100.0% of the smaller box",
+        "text": "-1",
+        "text_bbox": [
+          20.48828125,
+          52.57855224609375,
+          26.105270385742188,
+          156.57464599609375
+        ],
+        "other_text": "0",
+        "other_bbox": [
+          22.488279342651367,
+          100.71710968017578,
+          26.102279663085938,
+          107.97110748291016
+        ],
+        "object_count": 1,
+        "object_indexes": []
+      },
+      {
+        "severity": "FAIL",
+        "kind": "text-text",
+        "page": 1,
+        "message": "Text boxes overlap by 91.6% of the smaller box",
+        "text": "-1",
+        "text_bbox": [
+          20.48828125,
+          52.57855224609375,
+          26.105270385742188,
+          156.57464599609375
+        ],
+        "other_text": "1",
+        "other_bbox": [
+          22.488279342651367,
+          51.96710968017578,
+          26.102279663085938,
+          59.221107482910156
+        ],
+        "object_count": 1,
+        "object_indexes": []
+      }
+    ]
+  },
+  "difference_report": {
+    "pdf": "./07_figures/supplementary/distribution.pdf",
+    "upstream_verdict": "FIX BEFORE DELIVERY",
+    "adapted_verdict": "PASS",
+    "upstream_summary": {
+      "fail": 2,
+      "warn": 0,
+      "contained_fill_overlays": 0,
+      "contained_image_overlays": 0
+    },
+    "adapted_summary": {
+      "fail": 0,
+      "warn": 0,
+      "contained_fill_overlays": 0,
+      "contained_image_overlays": 0
+    },
+    "thresholds_unchanged": true,
+    "upstream_only_findings": [
+      {
+        "severity": "FAIL",
+        "kind": "text-text",
+        "page": 1,
+        "message": "Text boxes overlap by 100.0% of the smaller box",
+        "text": "-1",
+        "text_bbox": [
+          20.48828125,
+          52.57855224609375,
+          26.105270385742188,
+          156.57464599609375
+        ],
+        "other_text": "0",
+        "other_bbox": [
+          22.488279342651367,
+          100.71710968017578,
+          26.102279663085938,
+          107.97110748291016
+        ],
+        "object_count": 1,
+        "object_indexes": []
+      },
+      {
+        "severity": "FAIL",
+        "kind": "text-text",
+        "page": 1,
+        "message": "Text boxes overlap by 91.6% of the smaller box",
+        "text": "-1",
+        "text_bbox": [
+          20.48828125,
+          52.57855224609375,
+          26.105270385742188,
+          156.57464599609375
+        ],
+        "other_text": "1",
+        "other_bbox": [
+          22.488279342651367,
+          51.96710968017578,
+          26.102279663085938,
+          59.221107482910156
+        ],
+        "object_count": 1,
+        "object_indexes": []
+      }
+    ],
+    "adapted_only_findings": [],
+    "interpretation": "Text extraction and rotated-text geometry are refined. A finding absent after refinement is not automatically proven false; final-size visual review remains required."
+  }
+}

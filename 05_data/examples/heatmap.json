@@ -1,0 +1,16 @@
+{
+  "type": "heatmap",
+  "data": "heatmap.csv",
+  "profile": "main",
+  "options": {
+    "value_label": "Synthetic score",
+    "center": 0,
+    "missing_policy": "error",
+    "demo": true
+  },
+  "metadata": {
+    "data_kind": "synthetic",
+    "seed": 20261128,
+    "scope": "Synthetic plotting demonstration; not study results"
+  }
+}

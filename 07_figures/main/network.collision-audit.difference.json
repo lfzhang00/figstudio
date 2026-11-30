@@ -1,0 +1,21 @@
+{
+  "pdf": "./07_figures/main/network.pdf",
+  "upstream_verdict": "PASS",
+  "adapted_verdict": "PASS",
+  "upstream_summary": {
+    "fail": 0,
+    "warn": 0,
+    "contained_fill_overlays": 0,
+    "contained_image_overlays": 0
+  },
+  "adapted_summary": {
+    "fail": 0,
+    "warn": 0,
+    "contained_fill_overlays": 0,
+    "contained_image_overlays": 0
+  },
+  "thresholds_unchanged": true,
+  "upstream_only_findings": [],
+  "adapted_only_findings": [],
+  "interpretation": "Text extraction and rotated-text geometry are refined. A finding absent after refinement is not automatically proven false; final-size visual review remains required."
+}

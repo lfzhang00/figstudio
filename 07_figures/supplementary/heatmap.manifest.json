@@ -1,0 +1,56 @@
+{
+  "data_kind": "synthetic",
+  "seed": 20261128,
+  "scope": "Synthetic plotting demonstration; not study results",
+  "created_at": "2026-11-28T14:45:06.569735+08:00",
+  "type": "heatmap",
+  "n_rows": 30,
+  "n_independent": null,
+  "n_independent_note": "Not inferred from row count. See the supplied unit definition.",
+  "source_file": "heatmap.csv",
+  "source_sha256": "d27af634eed7d00e925e20745146e609003fb73dda27b2b323ed5d6f2623e6c6",
+  "options": {
+    "value_label": "Synthetic score",
+    "center": 0,
+    "missing_policy": "error",
+    "demo": true
+  },
+  "column_mapping": {},
+  "python": "3.11.12",
+  "style_family": "atlas",
+  "transformations": {
+    "rows_removed": 0,
+    "sorting": "none",
+    "statistical_tests": "none",
+    "model_fitting": "none",
+    "matrix": "No standardisation or clustering; unprovided cells are grey only when missing_policy=show"
+  },
+  "backend": "r",
+  "profile": "supplementary",
+  "dimensions_mm": [
+    90,
+    76
+  ],
+  "R": "R version 4.4.3 (2025-02-28)",
+  "ggplot2": "4.0.0",
+  "style_version": "1.0.0",
+  "font": "Arial",
+  "note": "Engineering rendering, not numerical replication or journal compliance",
+  "qa": {
+    "status": "REVIEW_REQUIRED",
+    "text_exit_code": 0,
+    "collision_exit_code": 0,
+    "text_status": "PASS",
+    "collision_status": "REVIEW REQUIRED",
+    "alignment_report": "heatmap.alignment.json",
+    "scope": "Geometry and glyph preflight. Visual/scientific review remains necessary.",
+    "human_review": "reviewed_final_pdf_no_blocking_visual_issue",
+    "visual_review_scope": "Actual final PDF raster previews; all 27 reviewed in contact sheets, with detailed reviews of composite, heatmap, volcano and style variants.",
+    "visual_review_date": "2026-11-28",
+    "remaining_warning_kinds": [
+      "text-image-edge"
+    ],
+    "visual_notes": "Automatic WARN remains. Legend text/background and colour-bar image-edge bounds show no visible occlusion; volcano label is close to its point but readable, with no stroked-path FAIL. New data/layout requires fresh review.",
+    "reviewed_pdf_sha256": "4deed6302cee2e964a0b56ad5223a61c32c4b6e631ce224b5d60722ae6ff46d1"
+  }
+}

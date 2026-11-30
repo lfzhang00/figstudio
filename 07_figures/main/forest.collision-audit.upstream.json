@@ -1,0 +1,228 @@
+{
+  "pdf": "./07_figures/main/forest.pdf",
+  "auditable": true,
+  "verdict": "FIX BEFORE DELIVERY",
+  "page_count": 1,
+  "visible_text_box_count": 13,
+  "text_trace_count": 18,
+  "stroke_path_count": 32,
+  "filled_region_count": 14,
+  "image_region_count": 0,
+  "summary": {
+    "fail": 8,
+    "warn": 1,
+    "contained_fill_overlays": 1,
+    "contained_image_overlays": 0
+  },
+  "thresholds": {
+    "text_inset_pt": 0.6,
+    "min_overlap_ratio": 0.05,
+    "clipping_tolerance_pt": 0.5
+  },
+  "findings": [
+    {
+      "severity": "FAIL",
+      "kind": "text-stroke",
+      "page": 1,
+      "message": "Text is crossed by 1 stroked path(s)",
+      "text": "ModelB",
+      "text_bbox": [
+        140.3640899658203,
+        9.87152099609375,
+        184.14804077148438,
+        16.37152099609375
+      ],
+      "other_text": null,
+      "other_bbox": [
+        148.70700073242188,
+        12.758000373840332,
+        155.51199340820312,
+        12.758000373840332
+      ],
+      "object_count": 1,
+      "object_indexes": [
+        44
+      ]
+    },
+    {
+      "severity": "FAIL",
+      "kind": "text-text",
+      "page": 1,
+      "message": "Text boxes overlap by 22.5% of the smaller box",
+      "text": "OutcomeB",
+      "text_bbox": [
+        8.503908157348633,
+        65.26214599609375,
+        42.835853576660156,
+        94.14495849609375
+      ],
+      "other_text": "OutcomeC",
+      "other_bbox": [
+        8.503908157348633,
+        87.64495849609375,
+        42.194496154785156,
+        116.52777099609375
+      ],
+      "object_count": 1,
+      "object_indexes": []
+    },
+    {
+      "severity": "FAIL",
+      "kind": "text-text",
+      "page": 1,
+      "message": "Text boxes overlap by 22.5% of the smaller box",
+      "text": "OutcomeC",
+      "text_bbox": [
+        8.503908157348633,
+        87.64495849609375,
+        42.194496154785156,
+        116.52777099609375
+      ],
+      "other_text": "OutcomeD",
+      "other_bbox": [
+        9.503907203674316,
+        110.02777099609375,
+        42.194496154785156,
+        138.91058349609375
+      ],
+      "object_count": 1,
+      "object_indexes": []
+    },
+    {
+      "severity": "FAIL",
+      "kind": "text-text",
+      "page": 1,
+      "message": "Text boxes overlap by 22.5% of the smaller box",
+      "text": "OutcomeA",
+      "text_bbox": [
+        9.503907203674316,
+        42.87933349609375,
+        42.83485412597656,
+        71.76214599609375
+      ],
+      "other_text": "OutcomeB",
+      "other_bbox": [
+        8.503908157348633,
+        65.26214599609375,
+        42.835853576660156,
+        94.14495849609375
+      ],
+      "object_count": 1,
+      "object_indexes": []
+    },
+    {
+      "severity": "FAIL",
+      "kind": "text-text",
+      "page": 1,
+      "message": "Text boxes overlap by 22.5% of the smaller box",
+      "text": "OutcomeD",
+      "text_bbox": [
+        9.503907203674316,
+        110.02777099609375,
+        42.194496154785156,
+        138.91058349609375
+      ],
+      "other_text": "OutcomeE",
+      "other_bbox": [
+        9.503907203674316,
+        132.41058349609375,
+        42.835853576660156,
+        161.29339599609375
+      ],
+      "object_count": 1,
+      "object_indexes": []
+    },
+    {
+      "severity": "FAIL",
+      "kind": "text-text",
+      "page": 1,
+      "message": "Text boxes overlap by 100.0% of the smaller box",
+      "text": "OutcomeE",
+      "text_bbox": [
+        9.503907203674316,
+        132.41058349609375,
+        42.835853576660156,
+        161.29339599609375
+      ],
+      "other_text": "OutcomeF",
+      "other_bbox": [
+        38.500404357910156,
+        154.79339599609375,
+        42.470863342285156,
+        161.29339599609375
+      ],
+      "object_count": 1,
+      "object_indexes": []
+    },
+    {
+      "severity": "FAIL",
+      "kind": "text-text",
+      "page": 1,
+      "message": "Text boxes overlap by 89.6% of the smaller box",
+      "text": "0.7",
+      "text_bbox": [
+        64.60546875,
+        177.63714599609375,
+        148.26145935058594,
+        184.13714599609375
+      ],
+      "other_text": "0.8",
+      "other_bbox": [
+        92.32146453857422,
+        177.02569580078125,
+        101.9349594116211,
+        184.2797088623047
+      ],
+      "object_count": 1,
+      "object_indexes": []
+    },
+    {
+      "severity": "FAIL",
+      "kind": "text-text",
+      "page": 1,
+      "message": "Text boxes overlap by 89.6% of the smaller box",
+      "text": "0.7",
+      "text_bbox": [
+        64.60546875,
+        177.63714599609375,
+        148.26145935058594,
+        184.13714599609375
+      ],
+      "other_text": "1.0",
+      "other_bbox": [
+        138.64695739746094,
+        177.02569580078125,
+        148.26046752929688,
+        184.2797088623047
+      ],
+      "object_count": 1,
+      "object_indexes": []
+    },
+    {
+      "severity": "WARN",
+      "kind": "text-fill-edge",
+      "page": 1,
+      "message": "Text partially overlaps the edge of 3 filled region(s)",
+      "text": "ModelB",
+      "text_bbox": [
+        140.3640899658203,
+        9.87152099609375,
+        184.14804077148438,
+        16.37152099609375
+      ],
+      "other_text": null,
+      "other_bbox": [
+        109.37899780273438,
+        8.503999710083008,
+        183.84799194335938,
+        22.67599868774414
+      ],
+      "object_count": 3,
+      "object_indexes": [
+        39000,
+        43000,
+        45000
+      ]
+    }
+  ]
+}

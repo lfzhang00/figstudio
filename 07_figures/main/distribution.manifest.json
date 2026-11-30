@@ -1,0 +1,55 @@
+{
+  "data_kind": "synthetic",
+  "seed": 20261128,
+  "scope": "Synthetic plotting demonstration; not study results",
+  "created_at": "2026-11-28T14:44:54.915676+08:00",
+  "type": "distribution",
+  "n_rows": 60,
+  "n_independent": 60,
+  "n_independent_note": "Distinct supplied IDs; the user must verify that IDs are independent experimental units.",
+  "source_file": "distribution.csv",
+  "source_sha256": "4300c4e7c0558c815aabd1fe6c49f161c7bf9c1b781ec617af99d0578dfddfdd",
+  "options": {
+    "paired": false,
+    "unit_definition": "Generated independent synthetic units",
+    "y_label": "Measurement (a.u.)",
+    "demo": true,
+    "independent_ids": 60
+  },
+  "column_mapping": {},
+  "python": "3.11.12",
+  "style_family": "atlas",
+  "transformations": {
+    "rows_removed": 0,
+    "sorting": "none",
+    "statistical_tests": "none",
+    "model_fitting": "none",
+    "descriptive_summary": "ggplot2 boxplot quartiles, median and 1.5-IQR whiskers; all raw observations shown"
+  },
+  "backend": "r",
+  "profile": "main",
+  "dimensions_mm": [
+    90,
+    76
+  ],
+  "R": "R version 4.4.3 (2025-02-28)",
+  "ggplot2": "4.0.0",
+  "style_version": "1.0.0",
+  "font": "Arial",
+  "note": "Engineering rendering, not numerical replication or journal compliance",
+  "qa": {
+    "status": "PASS",
+    "text_exit_code": 0,
+    "collision_exit_code": 0,
+    "text_status": "PASS",
+    "collision_status": "PASS",
+    "alignment_report": "distribution.alignment.json",
+    "scope": "Geometry and glyph preflight. Visual/scientific review remains necessary.",
+    "human_review": "reviewed_final_pdf_no_blocking_visual_issue",
+    "visual_review_scope": "Actual final PDF raster previews; all 27 reviewed in contact sheets, with detailed reviews of composite, heatmap, volcano and style variants.",
+    "visual_review_date": "2026-11-28",
+    "remaining_warning_kinds": [],
+    "visual_notes": "Automatic WARN remains. Legend text/background and colour-bar image-edge bounds show no visible occlusion; volcano label is close to its point but readable, with no stroked-path FAIL. New data/layout requires fresh review.",
+    "reviewed_pdf_sha256": "9fac6b69f01744bde0b82f6bbf16ed5ce36422e35a7d8495bc6feb9cfce0a4df"
+  }
+}

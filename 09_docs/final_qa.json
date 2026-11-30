@@ -1,0 +1,540 @@
+{
+  "date": "2026-11-28",
+  "figures": [
+    {
+      "figure": "07_figures/main/bar_interval",
+      "qa": {
+        "status": "REVIEW_REQUIRED",
+        "text_exit_code": 0,
+        "collision_exit_code": 0,
+        "text_status": "PASS",
+        "collision_status": "REVIEW REQUIRED",
+        "alignment_report": "bar_interval.alignment.json",
+        "scope": "Geometry and glyph preflight. Visual/scientific review remains necessary.",
+        "human_review": "reviewed_final_pdf_no_blocking_visual_issue",
+        "visual_review_scope": "Actual final PDF raster previews; all 27 reviewed in contact sheets, with detailed reviews of composite, heatmap, volcano and style variants.",
+        "visual_review_date": "2026-11-28",
+        "remaining_warning_kinds": [
+          "text-fill-edge"
+        ],
+        "visual_notes": "Automatic WARN remains. Legend text/background and colour-bar image-edge bounds show no visible occlusion; volcano label is close to its point but readable, with no stroked-path FAIL. New data/layout requires fresh review.",
+        "reviewed_pdf_sha256": "935516d78854f55a4cd890a9238ebb5faf70cc4a62663bbdeb362182c300ce41"
+      }
+    },
+    {
+      "figure": "07_figures/main/composition",
+      "qa": {
+        "status": "REVIEW_REQUIRED",
+        "text_exit_code": 0,
+        "collision_exit_code": 0,
+        "text_status": "PASS",
+        "collision_status": "REVIEW REQUIRED",
+        "alignment_report": "composition.alignment.json",
+        "scope": "Geometry and glyph preflight. Visual/scientific review remains necessary.",
+        "human_review": "reviewed_final_pdf_no_blocking_visual_issue",
+        "visual_review_scope": "Actual final PDF raster previews; all 27 reviewed in contact sheets, with detailed reviews of composite, heatmap, volcano and style variants.",
+        "visual_review_date": "2026-11-28",
+        "remaining_warning_kinds": [
+          "text-fill-edge"
+        ],
+        "visual_notes": "Automatic WARN remains. Legend text/background and colour-bar image-edge bounds show no visible occlusion; volcano label is close to its point but readable, with no stroked-path FAIL. New data/layout requires fresh review.",
+        "reviewed_pdf_sha256": "2930808cc3e0944538a541db05ce346392f8f47580fa797b21fe89a927762ccb"
+      }
+    },
+    {
+      "figure": "07_figures/main/distribution",
+      "qa": {
+        "status": "PASS",
+        "text_exit_code": 0,
+        "collision_exit_code": 0,
+        "text_status": "PASS",
+        "collision_status": "PASS",
+        "alignment_report": "distribution.alignment.json",
+        "scope": "Geometry and glyph preflight. Visual/scientific review remains necessary.",
+        "human_review": "reviewed_final_pdf_no_blocking_visual_issue",
+        "visual_review_scope": "Actual final PDF raster previews; all 27 reviewed in contact sheets, with detailed reviews of composite, heatmap, volcano and style variants.",
+        "visual_review_date": "2026-11-28",
+        "remaining_warning_kinds": [],
+        "visual_notes": "Automatic WARN remains. Legend text/background and colour-bar image-edge bounds show no visible occlusion; volcano label is close to its point but readable, with no stroked-path FAIL. New data/layout requires fresh review.",
+        "reviewed_pdf_sha256": "9fac6b69f01744bde0b82f6bbf16ed5ce36422e35a7d8495bc6feb9cfce0a4df"
+      }
+    },
+    {
+      "figure": "07_figures/main/forest",
+      "qa": {
+        "status": "REVIEW_REQUIRED",
+        "text_exit_code": 0,
+        "collision_exit_code": 0,
+        "text_status": "PASS",
+        "collision_status": "REVIEW REQUIRED",
+        "alignment_report": "forest.alignment.json",
+        "scope": "Geometry and glyph preflight. Visual/scientific review remains necessary.",
+        "human_review": "reviewed_final_pdf_no_blocking_visual_issue",
+        "visual_review_scope": "Actual final PDF raster previews; all 27 reviewed in contact sheets, with detailed reviews of composite, heatmap, volcano and style variants.",
+        "visual_review_date": "2026-11-28",
+        "remaining_warning_kinds": [
+          "text-fill-edge"
+        ],
+        "visual_notes": "Automatic WARN remains. Legend text/background and colour-bar image-edge bounds show no visible occlusion; volcano label is close to its point but readable, with no stroked-path FAIL. New data/layout requires fresh review.",
+        "reviewed_pdf_sha256": "6e37f0528e8f5e8d29d15ef546bd3314d0aeabe45ae6d61f3f56b77d01a8e728"
+      }
+    },
+    {
+      "figure": "07_figures/main/heatmap",
+      "qa": {
+        "status": "REVIEW_REQUIRED",
+        "text_exit_code": 0,
+        "collision_exit_code": 0,
+        "text_status": "PASS",
+        "collision_status": "REVIEW REQUIRED",
+        "alignment_report": "heatmap.alignment.json",
+        "scope": "Geometry and glyph preflight. Visual/scientific review remains necessary.",
+        "human_review": "reviewed_final_pdf_no_blocking_visual_issue",
+        "visual_review_scope": "Actual final PDF raster previews; all 27 reviewed in contact sheets, with detailed reviews of composite, heatmap, volcano and style variants.",
+        "visual_review_date": "2026-11-28",
+        "remaining_warning_kinds": [
+          "text-image-edge"
+        ],
+        "visual_notes": "Automatic WARN remains. Legend text/background and colour-bar image-edge bounds show no visible occlusion; volcano label is close to its point but readable, with no stroked-path FAIL. New data/layout requires fresh review.",
+        "reviewed_pdf_sha256": "2eb96e172e9e24f4b634fe9e28dea4ac76064a0800722a58a1fe8fc40063b2b1"
+      }
+    },
+    {
+      "figure": "07_figures/main/image_plate",
+      "qa": {
+        "status": "PASS",
+        "text_exit_code": 0,
+        "collision_exit_code": 0,
+        "text_status": "PASS",
+        "collision_status": "PASS",
+        "alignment_report": "image_plate.alignment.json",
+        "scope": "Geometry and glyph preflight. Visual/scientific review remains necessary.",
+        "human_review": "reviewed_final_pdf_no_blocking_visual_issue",
+        "visual_review_scope": "Actual final PDF raster previews; all 27 reviewed in contact sheets, with detailed reviews of composite, heatmap, volcano and style variants.",
+        "visual_review_date": "2026-11-28",
+        "remaining_warning_kinds": [],
+        "visual_notes": "Automatic WARN remains. Legend text/background and colour-bar image-edge bounds show no visible occlusion; volcano label is close to its point but readable, with no stroked-path FAIL. New data/layout requires fresh review.",
+        "reviewed_pdf_sha256": "e831e5e1890577fdf5dd9b59f602189bd506d9ffb7298fb4562adc3bea026efc"
+      }
+    },
+    {
+      "figure": "07_figures/main/lollipop",
+      "qa": {
+        "status": "REVIEW_REQUIRED",
+        "text_exit_code": 0,
+        "collision_exit_code": 0,
+        "text_status": "PASS",
+        "collision_status": "REVIEW REQUIRED",
+        "alignment_report": "lollipop.alignment.json",
+        "scope": "Geometry and glyph preflight. Visual/scientific review remains necessary.",
+        "human_review": "reviewed_final_pdf_no_blocking_visual_issue",
+        "visual_review_scope": "Actual final PDF raster previews; all 27 reviewed in contact sheets, with detailed reviews of composite, heatmap, volcano and style variants.",
+        "visual_review_date": "2026-11-28",
+        "remaining_warning_kinds": [
+          "text-fill-edge"
+        ],
+        "visual_notes": "Automatic WARN remains. Legend text/background and colour-bar image-edge bounds show no visible occlusion; volcano label is close to its point but readable, with no stroked-path FAIL. New data/layout requires fresh review.",
+        "reviewed_pdf_sha256": "0b76ff80a45d3ad19fb767f814eb3d10fda3109e26dd16412ba8550065d3b666"
+      }
+    },
+    {
+      "figure": "07_figures/main/network",
+      "qa": {
+        "status": "PASS",
+        "text_exit_code": 0,
+        "collision_exit_code": 0,
+        "text_status": "PASS",
+        "collision_status": "PASS",
+        "alignment_report": "network.alignment.json",
+        "scope": "Geometry and glyph preflight. Visual/scientific review remains necessary.",
+        "human_review": "reviewed_final_pdf_no_blocking_visual_issue",
+        "visual_review_scope": "Actual final PDF raster previews; all 27 reviewed in contact sheets, with detailed reviews of composite, heatmap, volcano and style variants.",
+        "visual_review_date": "2026-11-28",
+        "remaining_warning_kinds": [],
+        "visual_notes": "Automatic WARN remains. Legend text/background and colour-bar image-edge bounds show no visible occlusion; volcano label is close to its point but readable, with no stroked-path FAIL. New data/layout requires fresh review.",
+        "reviewed_pdf_sha256": "74bad9fe4a1a2fd5648224f0f530a119f2f6cb511daeb851a610285d3feedfc1"
+      }
+    },
+    {
+      "figure": "07_figures/main/roc",
+      "qa": {
+        "status": "REVIEW_REQUIRED",
+        "text_exit_code": 0,
+        "collision_exit_code": 0,
+        "text_status": "PASS",
+        "collision_status": "REVIEW REQUIRED",
+        "alignment_report": "roc.alignment.json",
+        "scope": "Geometry and glyph preflight. Visual/scientific review remains necessary.",
+        "human_review": "reviewed_final_pdf_no_blocking_visual_issue",
+        "visual_review_scope": "Actual final PDF raster previews; all 27 reviewed in contact sheets, with detailed reviews of composite, heatmap, volcano and style variants.",
+        "visual_review_date": "2026-11-28",
+        "remaining_warning_kinds": [
+          "text-fill-edge"
+        ],
+        "visual_notes": "Automatic WARN remains. Legend text/background and colour-bar image-edge bounds show no visible occlusion; volcano label is close to its point but readable, with no stroked-path FAIL. New data/layout requires fresh review.",
+        "reviewed_pdf_sha256": "b65f25b89b933ff807e615b33393a684f95dab7c24fbbc2d831c62c033dda802"
+      }
+    },
+    {
+      "figure": "07_figures/main/scatter",
+      "qa": {
+        "status": "REVIEW_REQUIRED",
+        "text_exit_code": 0,
+        "collision_exit_code": 0,
+        "text_status": "PASS",
+        "collision_status": "REVIEW REQUIRED",
+        "alignment_report": "scatter.alignment.json",
+        "scope": "Geometry and glyph preflight. Visual/scientific review remains necessary.",
+        "human_review": "reviewed_final_pdf_no_blocking_visual_issue",
+        "visual_review_scope": "Actual final PDF raster previews; all 27 reviewed in contact sheets, with detailed reviews of composite, heatmap, volcano and style variants.",
+        "visual_review_date": "2026-11-28",
+        "remaining_warning_kinds": [
+          "text-fill-edge"
+        ],
+        "visual_notes": "Automatic WARN remains. Legend text/background and colour-bar image-edge bounds show no visible occlusion; volcano label is close to its point but readable, with no stroked-path FAIL. New data/layout requires fresh review.",
+        "reviewed_pdf_sha256": "e8edc89beaef78ee20dcb6792509656b1ea4852dd0e2a003cb8b91685440988f"
+      }
+    },
+    {
+      "figure": "07_figures/main/trajectory",
+      "qa": {
+        "status": "REVIEW_REQUIRED",
+        "text_exit_code": 0,
+        "collision_exit_code": 0,
+        "text_status": "PASS",
+        "collision_status": "REVIEW REQUIRED",
+        "alignment_report": "trajectory.alignment.json",
+        "scope": "Geometry and glyph preflight. Visual/scientific review remains necessary.",
+        "human_review": "reviewed_final_pdf_no_blocking_visual_issue",
+        "visual_review_scope": "Actual final PDF raster previews; all 27 reviewed in contact sheets, with detailed reviews of composite, heatmap, volcano and style variants.",
+        "visual_review_date": "2026-11-28",
+        "remaining_warning_kinds": [
+          "text-fill-edge"
+        ],
+        "visual_notes": "Automatic WARN remains. Legend text/background and colour-bar image-edge bounds show no visible occlusion; volcano label is close to its point but readable, with no stroked-path FAIL. New data/layout requires fresh review.",
+        "reviewed_pdf_sha256": "b8435fad75d724fa1614fb94fa57d00460ec0f5039f645c2a418db352e731801"
+      }
+    },
+    {
+      "figure": "07_figures/main/volcano",
+      "qa": {
+        "status": "REVIEW_REQUIRED",
+        "text_exit_code": 0,
+        "collision_exit_code": 0,
+        "text_status": "PASS",
+        "collision_status": "REVIEW REQUIRED",
+        "alignment_report": "volcano.alignment.json",
+        "scope": "Geometry and glyph preflight. Visual/scientific review remains necessary.",
+        "human_review": "reviewed_final_pdf_no_blocking_visual_issue",
+        "visual_review_scope": "Actual final PDF raster previews; all 27 reviewed in contact sheets, with detailed reviews of composite, heatmap, volcano and style variants.",
+        "visual_review_date": "2026-11-28",
+        "remaining_warning_kinds": [
+          "text-fill-edge"
+        ],
+        "visual_notes": "Automatic WARN remains. Legend text/background and colour-bar image-edge bounds show no visible occlusion; volcano label is close to its point but readable, with no stroked-path FAIL. New data/layout requires fresh review.",
+        "reviewed_pdf_sha256": "8e4a2f346de18a1f31f38ff9c2194ff10012591483cdc0d0ec9b6d74c97cc1dd"
+      }
+    },
+    {
+      "figure": "07_figures/supplementary/bar_interval",
+      "qa": {
+        "status": "REVIEW_REQUIRED",
+        "text_exit_code": 0,
+        "collision_exit_code": 0,
+        "text_status": "PASS",
+        "collision_status": "REVIEW REQUIRED",
+        "alignment_report": "bar_interval.alignment.json",
+        "scope": "Geometry and glyph preflight. Visual/scientific review remains necessary.",
+        "human_review": "reviewed_final_pdf_no_blocking_visual_issue",
+        "visual_review_scope": "Actual final PDF raster previews; all 27 reviewed in contact sheets, with detailed reviews of composite, heatmap, volcano and style variants.",
+        "visual_review_date": "2026-11-28",
+        "remaining_warning_kinds": [
+          "text-fill-edge"
+        ],
+        "visual_notes": "Automatic WARN remains. Legend text/background and colour-bar image-edge bounds show no visible occlusion; volcano label is close to its point but readable, with no stroked-path FAIL. New data/layout requires fresh review.",
+        "reviewed_pdf_sha256": "15136219f3e654da312856e8a25df32fafc904c1375c43376f17dff480b08019"
+      }
+    },
+    {
+      "figure": "07_figures/supplementary/composition",
+      "qa": {
+        "status": "REVIEW_REQUIRED",
+        "text_exit_code": 0,
+        "collision_exit_code": 0,
+        "text_status": "PASS",
+        "collision_status": "REVIEW REQUIRED",
+        "alignment_report": "composition.alignment.json",
+        "scope": "Geometry and glyph preflight. Visual/scientific review remains necessary.",
+        "human_review": "reviewed_final_pdf_no_blocking_visual_issue",
+        "visual_review_scope": "Actual final PDF raster previews; all 27 reviewed in contact sheets, with detailed reviews of composite, heatmap, volcano and style variants.",
+        "visual_review_date": "2026-11-28",
+        "remaining_warning_kinds": [
+          "text-fill-edge"
+        ],
+        "visual_notes": "Automatic WARN remains. Legend text/background and colour-bar image-edge bounds show no visible occlusion; volcano label is close to its point but readable, with no stroked-path FAIL. New data/layout requires fresh review.",
+        "reviewed_pdf_sha256": "d41898ef3f4b4390e3a1e37f1e32a7f2922fa6c23c80d12a1fa9bd96ec166e21"
+      }
+    },
+    {
+      "figure": "07_figures/supplementary/distribution",
+      "qa": {
+        "status": "PASS",
+        "text_exit_code": 0,
+        "collision_exit_code": 0,
+        "text_status": "PASS",
+        "collision_status": "PASS",
+        "alignment_report": "distribution.alignment.json",
+        "scope": "Geometry and glyph preflight. Visual/scientific review remains necessary.",
+        "human_review": "reviewed_final_pdf_no_blocking_visual_issue",
+        "visual_review_scope": "Actual final PDF raster previews; all 27 reviewed in contact sheets, with detailed reviews of composite, heatmap, volcano and style variants.",
+        "visual_review_date": "2026-11-28",
+        "remaining_warning_kinds": [],
+        "visual_notes": "Automatic WARN remains. Legend text/background and colour-bar image-edge bounds show no visible occlusion; volcano label is close to its point but readable, with no stroked-path FAIL. New data/layout requires fresh review.",
+        "reviewed_pdf_sha256": "263b4a4ec6f1f2461ced2c7c6ba331fdeb1b5f70b7e04935e1fe1af155fce6ab"
+      }
+    },
+    {
+      "figure": "07_figures/supplementary/forest",
+      "qa": {
+        "status": "REVIEW_REQUIRED",
+        "text_exit_code": 0,
+        "collision_exit_code": 0,
+        "text_status": "PASS",
+        "collision_status": "REVIEW REQUIRED",
+        "alignment_report": "forest.alignment.json",
+        "scope": "Geometry and glyph preflight. Visual/scientific review remains necessary.",
+        "human_review": "reviewed_final_pdf_no_blocking_visual_issue",
+        "visual_review_scope": "Actual final PDF raster previews; all 27 reviewed in contact sheets, with detailed reviews of composite, heatmap, volcano and style variants.",
+        "visual_review_date": "2026-11-28",
+        "remaining_warning_kinds": [
+          "text-fill-edge"
+        ],
+        "visual_notes": "Automatic WARN remains. Legend text/background and colour-bar image-edge bounds show no visible occlusion; volcano label is close to its point but readable, with no stroked-path FAIL. New data/layout requires fresh review.",
+        "reviewed_pdf_sha256": "842e504a33baf2007f6faf1b6e8a30d8455152edc8c127b5376ab1d7ae5b4d54"
+      }
+    },
+    {
+      "figure": "07_figures/supplementary/heatmap",
+      "qa": {
+        "status": "REVIEW_REQUIRED",
+        "text_exit_code": 0,
+        "collision_exit_code": 0,
+        "text_status": "PASS",
+        "collision_status": "REVIEW REQUIRED",
+        "alignment_report": "heatmap.alignment.json",
+        "scope": "Geometry and glyph preflight. Visual/scientific review remains necessary.",
+        "human_review": "reviewed_final_pdf_no_blocking_visual_issue",
+        "visual_review_scope": "Actual final PDF raster previews; all 27 reviewed in contact sheets, with detailed reviews of composite, heatmap, volcano and style variants.",
+        "visual_review_date": "2026-11-28",
+        "remaining_warning_kinds": [
+          "text-image-edge"
+        ],
+        "visual_notes": "Automatic WARN remains. Legend text/background and colour-bar image-edge bounds show no visible occlusion; volcano label is close to its point but readable, with no stroked-path FAIL. New data/layout requires fresh review.",
+        "reviewed_pdf_sha256": "4deed6302cee2e964a0b56ad5223a61c32c4b6e631ce224b5d60722ae6ff46d1"
+      }
+    },
+    {
+      "figure": "07_figures/supplementary/image_plate",
+      "qa": {
+        "status": "PASS",
+        "text_exit_code": 0,
+        "collision_exit_code": 0,
+        "text_status": "PASS",
+        "collision_status": "PASS",
+        "alignment_report": "image_plate.alignment.json",
+        "scope": "Geometry and glyph preflight. Visual/scientific review remains necessary.",
+        "human_review": "reviewed_final_pdf_no_blocking_visual_issue",
+        "visual_review_scope": "Actual final PDF raster previews; all 27 reviewed in contact sheets, with detailed reviews of composite, heatmap, volcano and style variants.",
+        "visual_review_date": "2026-11-28",
+        "remaining_warning_kinds": [],
+        "visual_notes": "Automatic WARN remains. Legend text/background and colour-bar image-edge bounds show no visible occlusion; volcano label is close to its point but readable, with no stroked-path FAIL. New data/layout requires fresh review.",
+        "reviewed_pdf_sha256": "f7e62e1def04b6ea7fdf00594af060f99f09a14e70efcf4d06c123b4c69f0158"
+      }
+    },
+    {
+      "figure": "07_figures/supplementary/lollipop",
+      "qa": {
+        "status": "REVIEW_REQUIRED",
+        "text_exit_code": 0,
+        "collision_exit_code": 0,
+        "text_status": "PASS",
+        "collision_status": "REVIEW REQUIRED",
+        "alignment_report": "lollipop.alignment.json",
+        "scope": "Geometry and glyph preflight. Visual/scientific review remains necessary.",
+        "human_review": "reviewed_final_pdf_no_blocking_visual_issue",
+        "visual_review_scope": "Actual final PDF raster previews; all 27 reviewed in contact sheets, with detailed reviews of composite, heatmap, volcano and style variants.",
+        "visual_review_date": "2026-11-28",
+        "remaining_warning_kinds": [
+          "text-fill-edge"
+        ],
+        "visual_notes": "Automatic WARN remains. Legend text/background and colour-bar image-edge bounds show no visible occlusion; volcano label is close to its point but readable, with no stroked-path FAIL. New data/layout requires fresh review.",
+        "reviewed_pdf_sha256": "141eb98e63b5c4a6c007433390bc77fcc61f789b1a02150a3dc9debc7f5428e5"
+      }
+    },
+    {
+      "figure": "07_figures/supplementary/network",
+      "qa": {
+        "status": "PASS",
+        "text_exit_code": 0,
+        "collision_exit_code": 0,
+        "text_status": "PASS",
+        "collision_status": "PASS",
+        "alignment_report": "network.alignment.json",
+        "scope": "Geometry and glyph preflight. Visual/scientific review remains necessary.",
+        "human_review": "reviewed_final_pdf_no_blocking_visual_issue",
+        "visual_review_scope": "Actual final PDF raster previews; all 27 reviewed in contact sheets, with detailed reviews of composite, heatmap, volcano and style variants.",
+        "visual_review_date": "2026-11-28",
+        "remaining_warning_kinds": [],
+        "visual_notes": "Automatic WARN remains. Legend text/background and colour-bar image-edge bounds show no visible occlusion; volcano label is close to its point but readable, with no stroked-path FAIL. New data/layout requires fresh review.",
+        "reviewed_pdf_sha256": "e682f8984f7bb405232383d40bc66fdd1c1e748af2019aa665b5a982092f0835"
+      }
+    },
+    {
+      "figure": "07_figures/supplementary/roc",
+      "qa": {
+        "status": "REVIEW_REQUIRED",
+        "text_exit_code": 0,
+        "collision_exit_code": 0,
+        "text_status": "PASS",
+        "collision_status": "REVIEW REQUIRED",
+        "alignment_report": "roc.alignment.json",
+        "scope": "Geometry and glyph preflight. Visual/scientific review remains necessary.",
+        "human_review": "reviewed_final_pdf_no_blocking_visual_issue",
+        "visual_review_scope": "Actual final PDF raster previews; all 27 reviewed in contact sheets, with detailed reviews of composite, heatmap, volcano and style variants.",
+        "visual_review_date": "2026-11-28",
+        "remaining_warning_kinds": [
+          "text-fill-edge"
+        ],
+        "visual_notes": "Automatic WARN remains. Legend text/background and colour-bar image-edge bounds show no visible occlusion; volcano label is close to its point but readable, with no stroked-path FAIL. New data/layout requires fresh review.",
+        "reviewed_pdf_sha256": "1a7ea2862817e1b4c638212f848808a1a349da8cea138f6e951990dad44be7ca"
+      }
+    },
+    {
+      "figure": "07_figures/supplementary/scatter",
+      "qa": {
+        "status": "REVIEW_REQUIRED",
+        "text_exit_code": 0,
+        "collision_exit_code": 0,
+        "text_status": "PASS",
+        "collision_status": "REVIEW REQUIRED",
+        "alignment_report": "scatter.alignment.json",
+        "scope": "Geometry and glyph preflight. Visual/scientific review remains necessary.",
+        "human_review": "reviewed_final_pdf_no_blocking_visual_issue",
+        "visual_review_scope": "Actual final PDF raster previews; all 27 reviewed in contact sheets, with detailed reviews of composite, heatmap, volcano and style variants.",
+        "visual_review_date": "2026-11-28",
+        "remaining_warning_kinds": [
+          "text-fill-edge"
+        ],
+        "visual_notes": "Automatic WARN remains. Legend text/background and colour-bar image-edge bounds show no visible occlusion; volcano label is close to its point but readable, with no stroked-path FAIL. New data/layout requires fresh review.",
+        "reviewed_pdf_sha256": "5b873b1640dce4c37fdd8cb627fa93fd7b5c1685467497901728a18b2b8d3ebf"
+      }
+    },
+    {
+      "figure": "07_figures/supplementary/trajectory",
+      "qa": {
+        "status": "REVIEW_REQUIRED",
+        "text_exit_code": 0,
+        "collision_exit_code": 0,
+        "text_status": "PASS",
+        "collision_status": "REVIEW REQUIRED",
+        "alignment_report": "trajectory.alignment.json",
+        "scope": "Geometry and glyph preflight. Visual/scientific review remains necessary.",
+        "human_review": "reviewed_final_pdf_no_blocking_visual_issue",
+        "visual_review_scope": "Actual final PDF raster previews; all 27 reviewed in contact sheets, with detailed reviews of composite, heatmap, volcano and style variants.",
+        "visual_review_date": "2026-11-28",
+        "remaining_warning_kinds": [
+          "text-fill-edge"
+        ],
+        "visual_notes": "Automatic WARN remains. Legend text/background and colour-bar image-edge bounds show no visible occlusion; volcano label is close to its point but readable, with no stroked-path FAIL. New data/layout requires fresh review.",
+        "reviewed_pdf_sha256": "e00bb03e28b2595d2b26179c0f0ea1ca75a6a9ba4c6ac4e25178c19f956ef452"
+      }
+    },
+    {
+      "figure": "07_figures/supplementary/volcano",
+      "qa": {
+        "status": "REVIEW_REQUIRED",
+        "text_exit_code": 0,
+        "collision_exit_code": 0,
+        "text_status": "PASS",
+        "collision_status": "REVIEW REQUIRED",
+        "alignment_report": "volcano.alignment.json",
+        "scope": "Geometry and glyph preflight. Visual/scientific review remains necessary.",
+        "human_review": "reviewed_final_pdf_no_blocking_visual_issue",
+        "visual_review_scope": "Actual final PDF raster previews; all 27 reviewed in contact sheets, with detailed reviews of composite, heatmap, volcano and style variants.",
+        "visual_review_date": "2026-11-28",
+        "remaining_warning_kinds": [
+          "text-fill-edge"
+        ],
+        "visual_notes": "Automatic WARN remains. Legend text/background and colour-bar image-edge bounds show no visible occlusion; volcano label is close to its point but readable, with no stroked-path FAIL. New data/layout requires fresh review.",
+        "reviewed_pdf_sha256": "145dee732efd92e6ba59693a6ff0c8d9e53e3ee92af66c0ec2108a90f15514e1"
+      }
+    },
+    {
+      "figure": "07_figures/variants/atlas_forest",
+      "qa": {
+        "status": "REVIEW_REQUIRED",
+        "text_exit_code": 0,
+        "collision_exit_code": 0,
+        "text_status": "PASS",
+        "collision_status": "REVIEW REQUIRED",
+        "alignment_report": "atlas_forest.alignment.json",
+        "scope": "Geometry and glyph preflight. Visual/scientific review remains necessary.",
+        "human_review": "reviewed_final_pdf_no_blocking_visual_issue",
+        "visual_review_scope": "Actual final PDF raster previews; all 27 reviewed in contact sheets, with detailed reviews of composite, heatmap, volcano and style variants.",
+        "visual_review_date": "2026-11-28",
+        "remaining_warning_kinds": [
+          "text-fill-edge"
+        ],
+        "visual_notes": "Automatic WARN remains. Legend text/background and colour-bar image-edge bounds show no visible occlusion; volcano label is close to its point but readable, with no stroked-path FAIL. New data/layout requires fresh review.",
+        "reviewed_pdf_sha256": "1755d78f79c177873e7e52d4fdad98ebbb3cbe3ceeb3ac4bdd312a00f6c37653"
+      }
+    },
+    {
+      "figure": "07_figures/variants/legacy_scatter",
+      "qa": {
+        "status": "REVIEW_REQUIRED",
+        "text_exit_code": 0,
+        "collision_exit_code": 0,
+        "text_status": "PASS",
+        "collision_status": "REVIEW REQUIRED",
+        "alignment_report": "legacy_scatter.alignment.json",
+        "scope": "Geometry and glyph preflight. Visual/scientific review remains necessary.",
+        "human_review": "reviewed_final_pdf_no_blocking_visual_issue",
+        "visual_review_scope": "Actual final PDF raster previews; all 27 reviewed in contact sheets, with detailed reviews of composite, heatmap, volcano and style variants.",
+        "visual_review_date": "2026-11-28",
+        "remaining_warning_kinds": [
+          "text-fill-edge"
+        ],
+        "visual_notes": "Automatic WARN remains. Legend text/background and colour-bar image-edge bounds show no visible occlusion; volcano label is close to its point but readable, with no stroked-path FAIL. New data/layout requires fresh review.",
+        "reviewed_pdf_sha256": "4f5c0249e9f0ceb936c4a4c8b7649ad308409318ee5dd4fd0c49a1b916096541"
+      }
+    },
+    {
+      "figure": "07_figures/variants/volcano_hr",
+      "qa": {
+        "status": "REVIEW_REQUIRED",
+        "text_exit_code": 0,
+        "collision_exit_code": 0,
+        "text_status": "PASS",
+        "collision_status": "REVIEW REQUIRED",
+        "alignment_report": "volcano_hr.alignment.json",
+        "scope": "Geometry and glyph preflight. Visual/scientific review remains necessary.",
+        "human_review": "reviewed_final_pdf_no_blocking_visual_issue",
+        "visual_review_scope": "Actual final PDF raster previews; all 27 reviewed in contact sheets, with detailed reviews of composite, heatmap, volcano and style variants.",
+        "visual_review_date": "2026-11-28",
+        "remaining_warning_kinds": [
+          "text-fill-edge"
+        ],
+        "visual_notes": "Automatic WARN remains. Legend text/background and colour-bar image-edge bounds show no visible occlusion; volcano label is close to its point but readable, with no stroked-path FAIL. New data/layout requires fresh review.",
+        "reviewed_pdf_sha256": "7532226f6203e74ce8631226e08b08cab1e118ff22343acf763c86e6a08b7a20"
+      }
+    }
+  ],
+  "visual_review": {
+    "status": "已完成：27套最终PDF目视审读；无阻断性视觉问题，自动WARN保留",
+    "date": "2026-11-28",
+    "coverage": "27 actual PDF raster previews reviewed in three contact sheets; final composite/heatmap/volcano/family variants also reviewed in detail. This is visual engineering review, not numerical reproduction or scientific validation.",
+    "pdf_hashes_recorded": true,
+    "browser_offline_test": "not completed: file:// URL policy refusal"
+  }
+}

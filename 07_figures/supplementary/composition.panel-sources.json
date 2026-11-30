@@ -1,0 +1,80 @@
+[
+  {
+    "type": "trajectory",
+    "source_file": "supplementary_outcome_01.csv",
+    "source_sha256": "3a31cd471596ea4d4e092da1bb74cac96041570e1f5cfc5744fe1dce79148ef7",
+    "n_rows": 62,
+    "options": {
+      "title": "Outcome A",
+      "x_label": "Axis (a.u.)",
+      "y_label": "Estimate",
+      "interval_definition": "Synthetic illustrative band",
+      "demo": true
+    }
+  },
+  {
+    "type": "trajectory",
+    "source_file": "supplementary_outcome_02.csv",
+    "source_sha256": "3320fd1bcf1bb715c05b9f3fbcd9e69f4b711c7976f190c3e64d33b223f20217",
+    "n_rows": 62,
+    "options": {
+      "title": "Outcome B",
+      "x_label": "Axis (a.u.)",
+      "y_label": "Estimate",
+      "interval_definition": "Synthetic illustrative band",
+      "demo": true
+    }
+  },
+  {
+    "type": "trajectory",
+    "source_file": "supplementary_outcome_03.csv",
+    "source_sha256": "a3ac99ee7bc3aa7402fa602d4070f993439abc6860064607fd13adb4dc1c6491",
+    "n_rows": 62,
+    "options": {
+      "title": "Outcome C",
+      "x_label": "Axis (a.u.)",
+      "y_label": "Estimate",
+      "interval_definition": "Synthetic illustrative band",
+      "demo": true
+    }
+  },
+  {
+    "type": "trajectory",
+    "source_file": "supplementary_outcome_04.csv",
+    "source_sha256": "966736038f6aa17815158620827eaffdcbf63e4f898a6751f66435ad352523e4",
+    "n_rows": 62,
+    "options": {
+      "title": "Outcome D",
+      "x_label": "Axis (a.u.)",
+      "y_label": "Estimate",
+      "interval_definition": "Synthetic illustrative band",
+      "demo": true
+    }
+  },
+  {
+    "type": "trajectory",
+    "source_file": "supplementary_outcome_05.csv",
+    "source_sha256": "398ae506dab8171933635c9010e3d3080dedca4fc599bbe0ef11ba5949f262ce",
+    "n_rows": 62,
+    "options": {
+      "title": "Outcome E",
+      "x_label": "Axis (a.u.)",
+      "y_label": "Estimate",
+      "interval_definition": "Synthetic illustrative band",
+      "demo": true
+    }
+  },
+  {
+    "type": "trajectory",
+    "source_file": "supplementary_outcome_06.csv",
+    "source_sha256": "1b17d2554140d038cbe57997490c6157a6a3c545160cddae1fd119f7b9e6b8c6",
+    "n_rows": 62,
+    "options": {
+      "title": "Outcome F",
+      "x_label": "Axis (a.u.)",
+      "y_label": "Estimate",
+      "interval_definition": "Synthetic illustrative band",
+      "demo": true
+    }
+  }
+]

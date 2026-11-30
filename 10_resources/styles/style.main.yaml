@@ -1,0 +1,7 @@
+profile: main
+description: Main figures with a two-column layout and shared visual hierarchy.
+layout:
+  columns: 2
+  gap_mm: 4.0
+  composite_width_mm: 183
+  composite_height_mm: 132

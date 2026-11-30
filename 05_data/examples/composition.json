@@ -1,0 +1,25 @@
+{
+  "profile": "main",
+  "ncol": 2,
+  "width_mm": 183,
+  "height_mm": 158,
+  "panels": [
+    {
+      "spec": "forest.json"
+    },
+    {
+      "spec": "scatter.json"
+    },
+    {
+      "spec": "trajectory.json"
+    },
+    {
+      "spec": "lollipop.json"
+    }
+  ],
+  "metadata": {
+    "data_kind": "synthetic",
+    "seed": 20261128,
+    "scope": "Template gallery composition; panels do not constitute a study evidence chain"
+  }
+}

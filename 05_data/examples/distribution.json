@@ -1,0 +1,16 @@
+{
+  "type": "distribution",
+  "data": "distribution.csv",
+  "profile": "main",
+  "options": {
+    "paired": false,
+    "unit_definition": "Generated independent synthetic units",
+    "y_label": "Measurement (a.u.)",
+    "demo": true
+  },
+  "metadata": {
+    "data_kind": "synthetic",
+    "seed": 20261128,
+    "scope": "Synthetic plotting demonstration; not study results"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "type": "volcano",
+  "data": "volcano.csv",
+  "profile": "main",
+  "options": {
+    "effect_label": "Synthetic beta",
+    "effect_type": "beta",
+    "effect_null": 0,
+    "p_type": "adjusted",
+    "p_threshold": 0.01,
+    "label_values": [
+      "Feature-067",
+      "Feature-103",
+      "Feature-207",
+      "Feature-194"
+    ],
+    "demo": true
+  },
+  "metadata": {
+    "data_kind": "synthetic",
+    "seed": 20261128,
+    "scope": "Synthetic plotting demonstration; not study results"
+  },
+  "width_mm": 108,
+  "height_mm": 83
+}

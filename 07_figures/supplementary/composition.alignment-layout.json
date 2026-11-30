@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "backend": "r-patchwork",
+  "figure": {
+    "width_pt": 518.740157480315,
+    "height_pt": 405.354330708661
+  },
+  "panels": [
+    {
+      "id": "a",
+      "bbox_pt": [41.7184083309637, 228.879825653798, 171.165354330709, 354.862062541062],
+      "viewport": "ROOT::layout::panel-1.11-9-11-9",
+      "grid_id": "ROOT::layout",
+      "row_start": 10,
+      "row_stop": 11,
+      "col_start": 8,
+      "col_stop": 9
+    },
+    {
+      "id": "b",
+      "bbox_pt": [210.883762661672, 228.879825653798, 340.330708661417, 354.862062541062],
+      "viewport": "ROOT::layout::panel-2.11-24-11-24",
+      "grid_id": "ROOT::layout",
+      "row_start": 10,
+      "row_stop": 11,
+      "col_start": 23,
+      "col_stop": 24
+    },
+    {
+      "id": "c",
+      "bbox_pt": [380.049116992381, 228.879825653798, 509.496062992126, 354.862062541062],
+      "viewport": "ROOT::layout::panel-3.11-39-11-39",
+      "grid_id": "ROOT::layout",
+      "row_start": 10,
+      "row_stop": 11,
+      "col_start": 38,
+      "col_stop": 39
+    },
+    {
+      "id": "d",
+      "bbox_pt": [41.7184083309637, 41.2053323658328, 171.165354330709, 167.187569253096],
+      "viewport": "ROOT::layout::panel-4.29-9-29-9",
+      "grid_id": "ROOT::layout",
+      "row_start": 28,
+      "row_stop": 29,
+      "col_start": 8,
+      "col_stop": 9
+    },
+    {
+      "id": "e",
+      "bbox_pt": [210.883762661672, 41.2053323658328, 340.330708661417, 167.187569253096],
+      "viewport": "ROOT::layout::panel-5.29-24-29-24",
+      "grid_id": "ROOT::layout",
+      "row_start": 28,
+      "row_stop": 29,
+      "col_start": 23,
+      "col_stop": 24
+    },
+    {
+      "id": "f",
+      "bbox_pt": [380.049116992381, 41.2053323658328, 509.496062992126, 167.187569253096],
+      "viewport": "ROOT::layout::panel-6.29-39-29-39",
+      "grid_id": "ROOT::layout",
+      "row_start": 28,
+      "row_stop": 29,
+      "col_start": 38,
+      "col_stop": 39
+    }
+  ],
+  "exemptions": [],
+  "measurement": {
+    "adapter": "cairo-rendered-viewport-v1",
+    "font_family": "Arial",
+    "units": "PDF physical points (inches times 72)",
+    "method": "deviceLoc on each forced rendered panel viewport; no conversion of unresolved null units",
+    "panel_labels": "Panel-label ink anchors require separate visual review; not inferred from the panel rectangle",
+    "nested_layout": "Within-grid comparisons inferred from true gtable cells; cross-grid comparisons require explicit row_groups/column_groups"
+  }
+}

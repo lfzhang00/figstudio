@@ -1,0 +1,107 @@
+version: 1.0.0
+profile: base
+family: atlas
+description: Shared typography, colours, marks and layout for scientific figures.
+typography:
+  family: Arial
+  fallback:
+  - Helvetica
+  - DejaVu Sans
+  - PingFang SC
+  base_pt: 7.0
+  axis_pt: 7.0
+  tick_pt: 6.5
+  legend_pt: 6.5
+  title_pt: 8.0
+  panel_pt: 9.0
+  caption_pt: 5.5
+colors:
+  background: '#FFFFFF'
+  panel_background: '#FFFFFF'
+  text: '#202020'
+  axis: '#252525'
+  muted: '#686868'
+  neutral: '#A7AAAC'
+  reference: '#777777'
+  missing: '#E5E5E5'
+  row_band: '#F1F1F1'
+  positive: '#DB5143'
+  negative: '#3552A4'
+  categorical:
+  - '#3552A4'
+  - '#DB5143'
+  - '#309D88'
+  - '#D4A35B'
+  - '#BD5E67'
+  - '#6BA4B4'
+  sequential:
+  - '#F1F5F8'
+  - '#6BA4B4'
+  - '#4073A4'
+  diverging:
+  - '#3552A4'
+  - '#FFFFFF'
+  - '#DB5143'
+marks:
+  axis_width_mm: 0.22
+  reference_width_mm: 0.25
+  interval_width_mm: 0.35
+  line_width_mm: 0.5
+  point_mm: 1.7
+  point_alpha: 0.72
+  band_alpha: 0.17
+layout:
+  gap_mm: 4.0
+  single_width_mm: 90
+  single_height_mm: 76
+  composite_width_mm: 183
+  composite_height_mm: 132
+  columns: 2
+  panel_labels: lowercase
+forest:
+  point_shape: 15
+  row_bands: true
+export:
+  dpi: 300
+  minimum_text_pt: 5.0
+  formats:
+  - pdf
+  - svg
+  - png
+families:
+  atlas:
+    description: Red, blue and teal categorical palette with a white background.
+  clinical_blue:
+    description: Deep-blue estimates with an unbanded forest layout.
+    colors:
+      categorical:
+      - '#002FA7'
+      - '#6BA4B4'
+      - '#DB5143'
+      - '#309D88'
+      - '#D4A35B'
+      - '#BD5E67'
+    forest:
+      point_shape: 15
+      row_bands: false
+  effect_blue_red:
+    description: Blue for negative effects and red for positive effects, with circular forest marks.
+    forest:
+      point_shape: 16
+      row_bands: true
+  legacy_dense_dark:
+    description: Dark panel backgrounds, pastel categorical colours and uppercase panel labels.
+    colors:
+      panel_background: '#414141'
+      text: '#252525'
+      axis: '#252525'
+      neutral: '#C6C6C6'
+      categorical:
+      - '#65B5E3'
+      - '#F2908C'
+      - '#74CAB4'
+      - '#E8BF64'
+      - '#BD9AD9'
+      - '#A7D5D9'
+    layout:
+      panel_labels: uppercase

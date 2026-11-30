@@ -1,0 +1,68 @@
+{
+  "pdf": "./07_figures/supplementary/distribution.pdf",
+  "auditable": true,
+  "verdict": "FIX BEFORE DELIVERY",
+  "page_count": 1,
+  "visible_text_box_count": 7,
+  "text_trace_count": 11,
+  "stroke_path_count": 75,
+  "filled_region_count": 65,
+  "image_region_count": 0,
+  "summary": {
+    "fail": 2,
+    "warn": 0,
+    "contained_fill_overlays": 0,
+    "contained_image_overlays": 0
+  },
+  "thresholds": {
+    "text_inset_pt": 0.6,
+    "min_overlap_ratio": 0.05,
+    "clipping_tolerance_pt": 0.5
+  },
+  "findings": [
+    {
+      "severity": "FAIL",
+      "kind": "text-text",
+      "page": 1,
+      "message": "Text boxes overlap by 100.0% of the smaller box",
+      "text": "-1",
+      "text_bbox": [
+        20.48828125,
+        52.57855224609375,
+        26.105270385742188,
+        156.57464599609375
+      ],
+      "other_text": "0",
+      "other_bbox": [
+        22.488279342651367,
+        100.71710968017578,
+        26.102279663085938,
+        107.97110748291016
+      ],
+      "object_count": 1,
+      "object_indexes": []
+    },
+    {
+      "severity": "FAIL",
+      "kind": "text-text",
+      "page": 1,
+      "message": "Text boxes overlap by 91.6% of the smaller box",
+      "text": "-1",
+      "text_bbox": [
+        20.48828125,
+        52.57855224609375,
+        26.105270385742188,
+        156.57464599609375
+      ],
+      "other_text": "1",
+      "other_bbox": [
+        22.488279342651367,
+        51.96710968017578,
+        26.102279663085938,
+        59.221107482910156
+      ],
+      "object_count": 1,
+      "object_indexes": []
+    }
+  ]
+}
