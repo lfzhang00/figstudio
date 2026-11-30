@@ -1,0 +1,18 @@
+{
+  "type": "network",
+  "data": "network.csv",
+  "profile": "supplementary",
+  "options": {
+    "nodes": "nodes.csv",
+    "directed": false,
+    "coordinate_semantics": "Synthetic circle layout, not brain coordinates",
+    "demo": true
+  },
+  "metadata": {
+    "data_kind": "synthetic",
+    "seed": 20261128,
+    "scope": "Synthetic plotting demonstration; not study results"
+  },
+  "width_mm": 116,
+  "height_mm": 100
+}

@@ -24,6 +24,8 @@ def save(name, rows, options, **kwargs):
             "metadata": {"data_kind": "synthetic", "seed": SEED,
                          "scope": "Synthetic plotting demonstration; not study results"}} | kwargs
     (OUT / f"{name}.json").write_text(json.dumps(spec, indent=2, ensure_ascii=False) + "\n")
+    supplementary = spec | {"profile": "supplementary"}
+    (OUT / f"{name}.supplementary.json").write_text(json.dumps(supplementary, indent=2, ensure_ascii=False) + "\n")
 
 
 def main():

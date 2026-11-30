@@ -22,13 +22,28 @@ CSS = '''
 :root{--blue:#3552a4;--red:#db5143;--teal:#309d88;--ink:#202020;--muted:#686868;--line:#d9dcdf;--wash:#f4f6f8}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);background:white;font:16px/1.75 -apple-system,BlinkMacSystemFont,"PingFang SC","Noto Sans CJK SC",Arial,sans-serif}header,main,footer{max-width:1280px;margin:auto;padding:0 44px}header{padding-top:25px}a{color:var(--blue);text-underline-offset:4px}.topline{display:flex;justify-content:space-between;gap:20px;border-bottom:1px solid var(--ink);padding-bottom:18px}.wordmark{font:700 18px/1.3 Arial,sans-serif;letter-spacing:.04em}.edition,figcaption,.small{font-size:13px;color:var(--muted)}nav{display:flex;gap:24px;flex-wrap:wrap;margin:18px 0}nav a{font-size:13px}.active{font-weight:700}.kicker{font:600 12px Arial,sans-serif;letter-spacing:.12em;color:var(--blue);margin:38px 0 13px}h1{font-size:clamp(34px,4.5vw,58px);line-height:1.18;letter-spacing:-.04em;margin:0 0 24px;max-width:950px}h2{font-size:25px;margin:0 0 18px}h3{font-size:18px;margin:0 0 10px}p{max-width:950px;margin:0 0 17px}.lead{font-size:18px;color:#41464c}.band{border-top:1px solid var(--ink);margin-top:42px;padding-top:25px}.scope{display:flex;gap:30px;flex-wrap:wrap;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:18px 0;margin:25px 0}.scope b{display:block;font:600 31px Arial,sans-serif}.scope span{font-size:12px;color:var(--muted)}.note{border-left:3px solid var(--teal);padding:12px 18px;background:#f4f8f7;margin:20px 0}.warning{border-color:var(--red);background:#fcf5f4}.swatches{display:flex;gap:3px;margin:20px 0}.swatches span{height:13px;flex:1}figure{margin:0 0 25px;min-width:0}figure img{width:100%;height:auto;border:1px solid #e8eaed;display:block}figcaption{margin-top:9px}.gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:25px}.gallery article{border-top:2px solid var(--line);padding-top:15px;min-width:0}.gallery img{aspect-ratio:1.2;object-fit:contain}.controls{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin:20px 0}button,select{font:inherit;font-size:13px;background:white;padding:8px 14px;border:1px solid #c4c9ce;color:var(--ink);cursor:pointer}button.active{background:var(--blue);color:white}.tag{display:inline-block;border:1px solid var(--line);font:600 11px Arial,sans-serif;padding:5px 7px;margin-bottom:10px}.downloads{display:flex;gap:12px;flex-wrap:wrap;font-size:12px}.tablewrap{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:13px;margin:16px 0 26px}th{text-align:left;border-top:1px solid var(--ink);border-bottom:1px solid var(--ink);padding:10px 12px}td{vertical-align:top;border-bottom:1px solid #e7e9ec;padding:11px 12px}pre,code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px;padding:18px;background:var(--wash);border-left:2px solid var(--blue)}.rule{border-top:1px solid var(--line);margin-top:25px;padding-top:20px}footer{margin-top:65px;padding-bottom:25px;color:var(--muted);font-size:12px}footer div{border-top:1px solid var(--ink);padding-top:16px;display:flex;justify-content:space-between;gap:18px}[hidden]{display:none!important}@media(max-width:800px){header,main,footer{padding-left:22px;padding-right:22px}.gallery{grid-template-columns:repeat(2,minmax(0,1fr))}.topline{align-items:start}.edition{font-size:11px}.tablewrap table{min-width:600px}}@media(max-width:480px){.gallery{grid-template-columns:1fr}.edition{max-width:130px;text-align:right}nav{gap:14px}h1{font-size:38px}}@media print{nav,.controls{display:none}body{font-size:10pt}h1{font-size:26pt}figure,article{break-inside:avoid}}
 '''
+CSS += '\n.profile-preview{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:22px 0;margin:20px 0 25px}.profile-preview figure{max-width:760px;margin-bottom:12px}.profile-preview img{max-height:460px;object-fit:contain}\n'
 JS = '''
-document.querySelectorAll('[data-profile]').forEach(b=>b.addEventListener('click',()=>{const p=b.dataset.profile;document.querySelectorAll('[data-profile]').forEach(x=>x.classList.toggle('active',x===b));document.querySelectorAll('[data-main][data-supplementary]').forEach(img=>img.src=img.dataset[p]);document.querySelectorAll('[data-current-profile]').forEach(x=>x.textContent=p==='main'?'正文主图':'补充图');}));
+const profileButtons=document.querySelectorAll('button[data-profile]');
+function setProfile(profile){
+  profileButtons.forEach(button=>{const selected=button.dataset.profile===profile;button.classList.toggle('active',selected);button.setAttribute('aria-pressed',String(selected));});
+  document.querySelectorAll('[data-main][data-supplementary]').forEach(element=>{
+    const attribute=element.tagName==='A'?'href':'src';
+    element.setAttribute(attribute,element.dataset[profile]);
+  });
+  document.querySelectorAll('[data-current-profile]').forEach(element=>element.textContent=profile==='main'?'正文主图':'补充图');
+  document.querySelectorAll('[data-main-text][data-supplementary-text]').forEach(element=>element.textContent=element.dataset[profile+'Text']);
+}
+profileButtons.forEach(button=>button.addEventListener('click',()=>setProfile(button.dataset.profile)));
+if(profileButtons.length)setProfile('main');
 const filter=document.getElementById('template-filter');if(filter)filter.addEventListener('change',()=>{document.querySelectorAll('[data-backend]').forEach(x=>x.hidden=filter.value!=='all'&&filter.value!==x.dataset.backend)});
 '''
 
 def link(path, text):
     return f'<a href="../{E(path)}">{E(text)}</a>'
+
+def profile_link(main, supplementary, text):
+    return f'<a href="../{E(main)}" data-main="../{E(main)}" data-supplementary="../{E(supplementary)}">{E(text)}</a>'
 
 def table(headers, rows):
     return '<div class="tablewrap"><table><thead><tr>'+''.join(f'<th>{E(x)}</th>' for x in headers)+'</tr></thead><tbody>'+''.join('<tr>'+''.join(f'<td>{x}</td>' for x in row)+'</tr>' for row in rows)+'</tbody></table></div>'
@@ -60,7 +75,7 @@ def main():
     qa_note = f'{n} 套合成示例：自动 PASS {counts["PASS"]}、REVIEW_REQUIRED {counts["REVIEW_REQUIRED"]}、FAIL {counts["FAIL"]}。人工审读记录与自动警告分别保留；新数据或尺寸须重新审图。'
     scope = '<div class="scope"><div><b>11</b><span>图型 / R 为主</span></div><div><b>2</b><span>主图与补图配置</span></div><div><b>4</b><span>配色与布局分支</span></div><div><b>3</b><span>PDF / SVG / PNG</span></div></div>'
     swatches = '<div class="swatches">' + ''.join(f'<span style="background:{c}"></span>' for c in style['colors']['categorical']) + '</div>'
-    controls = '<div class="controls"><button class="active" data-profile="main">正文主图</button><button data-profile="supplementary">补充图</button></div>'
+    controls = '<div class="controls" role="group" aria-label="选择图形用途"><button type="button" class="active" data-profile="main" aria-pressed="true">正文主图</button><button type="button" data-profile="supplementary" aria-pressed="false">补充图</button><span class="small" role="status" aria-live="polite">当前：<strong data-current-profile>正文主图</strong></span></div>'
     prompt = '使用 $figure-studio 根据我的数据绘图。\n用途：正文主图 / 补充图\n输入文件、图型、颜色意义：……\n独立单位、n、区间/P 定义：……\n输出目录：……；导出 PDF/SVG/PNG、输入副本、参数和 QA。'
     command = './figstudio doctor\n./figstudio validate --spec 05_data/examples/forest.json\n./figstudio plot --spec 05_data/examples/forest.json --out 07_figures/my_demo/forest\n./figstudio compose --spec 05_data/examples/supplementary_grid.json --out 07_figures/my_demo/supplementary'
 
@@ -112,9 +127,13 @@ def main():
     cards = []
     for kind, item in REGISTRY.items():
         img = figure(f'07_figures/main/{kind}.png', f'合成演示 · {item["backend"]}', f'data-main="../07_figures/main/{kind}.png" data-supplementary="../07_figures/supplementary/{kind}.png"')
-        downloads = ''.join(link(f'07_figures/main/{kind}.{ext}', ext.upper()) for ext in ['pdf', 'svg', 'png']) + link(f'05_data/examples/{kind}.json', '规格')
-        cards.append(f'<article data-backend="{item["backend"]}"><span class="tag">{kind}</span><h3>{E(item["description"])}</h3>{img}<p class="small">必填：{E(", ".join(item["required"]))}</p><div class="downloads">{downloads}</div></article>')
-    gallery = controls + '<div class="controls"><label for="template-filter">后端</label><select id="template-filter"><option value="all">全部</option><option value="r">R</option><option value="python">Python</option></select><span class="small">切换影响预览；下载为 main，补图见 07_figures/supplementary。</span></div><div class="gallery">' + ''.join(cards) + '</div>'
+        downloads = ''.join(profile_link(f'07_figures/main/{kind}.{ext}', f'07_figures/supplementary/{kind}.{ext}', ext.upper()) for ext in ['pdf', 'svg', 'png']) + profile_link(f'05_data/examples/{kind}.json', f'05_data/examples/{kind}.supplementary.json', '规格')
+        cards.append(f'<article data-backend="{item["backend"]}"><span class="tag">{kind}</span><h3>{E(item["description"])}</h3>{img}<p class="small"><strong data-current-profile>正文主图</strong> · 必填：{E(", ".join(item["required"]))}</p><div class="downloads">{downloads}</div></article>')
+    preview = '<section class="profile-preview"><h2><span data-current-profile>正文主图</span> · 组合预览</h2>'
+    preview += '<p class="small" data-main-text="正文主图：两列四面板，突出核心比较。" data-supplementary-text="补充图：三列六面板，扩展结果覆盖。">正文主图：两列四面板，突出核心比较。</p>'
+    preview += figure('07_figures/main/composition.png', '合成组合示例，仅用于展示版式。', 'data-main="../07_figures/main/composition.png" data-supplementary="../07_figures/supplementary/composition.png"')
+    preview += '<div class="downloads">' + ''.join(profile_link(f'07_figures/main/composition.{ext}', f'07_figures/supplementary/composition.{ext}', ext.upper()) for ext in ['pdf', 'svg', 'png']) + profile_link('05_data/examples/composition.json', '05_data/examples/supplementary_grid.json', '组合规格') + '</div></section>'
+    gallery = controls + preview + '<div class="controls"><label for="template-filter">后端</label><select id="template-filter"><option value="all">全部</option><option value="r">R</option><option value="python">Python</option></select></div><p class="small">切换同步更新预览、下载与规格。单图沿用相同的字号和配色，外观可能一致；主补布局见上方组合预览。</p><div class="gallery">' + ''.join(cards) + '</div>'
     gallery += '<section class="band"><h2>调用</h2><pre>./figstudio validate --spec my_figure.json\n./figstudio plot --spec my_figure.json --out 07_figures/my_study/figure1\n./figstudio compose --spec my_panels.json --out 07_figures/my_study/figure2</pre><p>' + link('09_docs/data_contract.md', '数据合同') + ' · ' + link('09_docs/skill/figure-studio/SKILL.md', 'skill') + '</p><div class="note">真实数据规格须移除演示标识；输入校验检查结构与必要统计定义，不代替统计分析。</div></section>'
     page(4, '提供自己的数据，<br>调用同一套规则', '11 图型保留输入、参数、版本与图形检查记录。', gallery)
 

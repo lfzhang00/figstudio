@@ -147,8 +147,8 @@
   "non_ascii_paths": [],
   "share": {
     "file": "12_share/research_figure_studio_summary.html",
-    "bytes": 634092,
-    "sha256": "19ab7d45f3de20a228bdea9b8bb63c92ebcac8fd313e1e519ffb1ea946b058da",
+    "bytes": 634330,
+    "sha256": "23dfb9d4d27e0d5bbb0b006d8a61f5b6b8754397dd86347cf0e003c3e704995d",
     "embedded_images": 2,
     "complete_tables_embedded": false,
     "copied_to_empty_directory": "11_temp/share_offline_check",

@@ -1,0 +1,14 @@
+{
+  "type": "lollipop",
+  "data": "lollipop.csv",
+  "profile": "supplementary",
+  "options": {
+    "x_label": "Supplied score (a.u.)",
+    "demo": true
+  },
+  "metadata": {
+    "data_kind": "synthetic",
+    "seed": 20261128,
+    "scope": "Synthetic plotting demonstration; not study results"
+  }
+}

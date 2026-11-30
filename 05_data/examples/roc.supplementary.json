@@ -1,0 +1,14 @@
+{
+  "type": "roc",
+  "data": "roc.csv",
+  "profile": "supplementary",
+  "options": {
+    "coordinate_origin": "Generated analytic display curves; no classifier trained",
+    "demo": true
+  },
+  "metadata": {
+    "data_kind": "synthetic",
+    "seed": 20261128,
+    "scope": "Synthetic plotting demonstration; not study results"
+  }
+}
